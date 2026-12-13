@@ -9,42 +9,52 @@
       content="СЕРТЕКС — сертификация и декларирование продукции в России и странах ЕАЭС."
     />
     <link rel="icon" href="favicon.png" />
-    <link rel="stylesheet" href="styles.css?v=cta-spacing-20261114-2" />
+    <link rel="stylesheet" href="styles.css?v=desktop-frame-1171275035-partners-1" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
     <title>СЕРТЕКС — центр по сертификации</title>
   </head>
   <body>
-    <header class="site-header">
+    <header class="site-header site-header--home">
   <div class="topbar container">
     <a class="logo" href="#top" aria-label="СЕРТЕКС — на главную">
       <img src="assets/icons/logo.svg" alt="СЕРТЕКС" />
       <span>Центр по сертификации</span>
     </a>
 
-    <form class="header-search-form" role="search">
-      <input type="search" name="q" placeholder="Поиск" aria-label="Поиск по сайту" />
-      <button type="submit" aria-label="Найти">
-        <img class="search-icon" src="assets/icons/search-grey.svg" alt="" aria-hidden="true" />
-      </button>
-    </form>
+    <div class="header-desktop-tools">
+      <form class="header-search-form" role="search">
+        <input type="search" name="q" placeholder="Поиск" aria-label="Поиск по сайту" />
+        <button type="submit" aria-label="Найти">
+          <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11.0743" cy="10.7657" r="8.0743" fill="none" stroke="currentColor" stroke-width="1.6" />
+            <path d="M21 21l-4.125-4.125" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </button>
+      </form>
 
-    <div class="header-location">
-      <img src="assets/icons/emblem.svg" alt="" />
-      <span>Работаем по всей<br />России и ЕАЭС</span>
+      <div class="header-contact-group">
+        <div class="header-location">
+          <img src="assets/icons/emblem.svg" alt="" />
+          <span>Работаем по всей<br />России и ЕАЭС</span>
+        </div>
+
+        <a class="header-email" href="mailto:info@sertex.org">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 8l7.89 5.26a2 2 0 0 0 2.22 0L21 8M5 19h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>info@sertex.org</span>
+        </a>
+
+        <div class="header-phones">
+          <a href="tel:88007076612">8 (800) 707 66 12</a>
+          <a href="tel:84956443810">8 (495) 644 38 10</a>
+        </div>
+
+        <button class="button button-outline header-cta" type="button" data-open-application>
+          Оставить заявку
+        </button>
+      </div>
     </div>
-
-    <a class="header-email" href="mailto:info@sertex.org">
-      <img src="assets/icons/envelope-blue.svg" alt="" aria-hidden="true" />info@sertex.org
-    </a>
-
-    <div class="header-phones">
-      <a href="tel:88007076612">8 (800) 707 66 12</a>
-      <a href="tel:84956443810">8 (495) 644 38 10</a>
-    </div>
-
-    <button class="button button-outline header-cta" type="button" data-open-application>
-      Оставить заявку
-    </button>
 
     <div class="mobile-header-actions">
       <button class="mobile-phone-btn" type="button" aria-label="Заказать звонок" data-open-application>
@@ -61,15 +71,21 @@
   <!-- Десктопная навигация -->
   <nav class="main-nav" aria-label="Основная навигация">
     <div class="container nav-inner">
-      <div class="nav-mega-trigger" data-mega="services">
-        <a class="button services-button" href="#services">
-          <img class="menu-icon" src="assets/icons/menu-blue-small.svg" alt="" aria-hidden="true" />
-          Все услуги
-        </a>
-      </div>
+      <div class="nav-primary-actions">
+        <div class="nav-mega-trigger" data-mega="services">
+          <a class="button services-button" href="#services">
+            <span class="menu-icon-frame" aria-hidden="true">
+              <svg class="menu-icon" viewBox="0 0 24 24">
+                <path d="M4.5 7.5h15M4.5 12h15M4.5 16.5h8.25" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </span>
+            Все услуги
+          </a>
+        </div>
 
-      <div class="nav-mega-trigger" data-mega="industries">
-        <a class="nav-pill" href="industries.html">Отрасли</a>
+        <div class="nav-mega-trigger" data-mega="industries">
+          <a class="nav-pill" href="industries.html">Отрасли</a>
+        </div>
       </div>
 
       <div class="nav-links">
@@ -247,53 +263,57 @@
 
           <div class="services-layout">
             <div class="service-list">
-              <div class="service-accordion-item">
-                <button class="service-item" type="button" aria-expanded="false">
-                  <span>Свидетельства государственной регистрации (СГР)</span>
-                  <b><img src="assets/icons/plus-white-small.svg" alt="" aria-hidden="true" /></b>
-                </button>
+              <div class="service-list-column">
+                <div class="service-accordion-item">
+                  <button class="service-item" type="button" aria-expanded="false">
+                    <span>Свидетельства государственной регистрации (СГР)</span>
+                    <b><img src="assets/icons/plus-white-small.svg" alt="" aria-hidden="true" /></b>
+                  </button>
+                </div>
+                <div class="service-accordion-item">
+                  <button class="service-item" type="button" aria-expanded="false">
+                    <span>Сертификаты соответствия</span>
+                    <b><img src="assets/icons/plus-white-small.svg" alt="" aria-hidden="true" /></b>
+                  </button>
+                </div>
+                <div class="service-accordion-item">
+                  <button class="service-item" type="button" aria-expanded="false">
+                    <span>Декларации о соответствии</span>
+                    <b><img src="assets/icons/plus-white-small.svg" alt="" aria-hidden="true" /></b>
+                  </button>
+                </div>
+                <div class="service-accordion-item">
+                  <button class="service-item" type="button" aria-expanded="false">
+                    <span>Сертификационные испытания</span>
+                    <b><img src="assets/icons/plus-white-small.svg" alt="" aria-hidden="true" /></b>
+                  </button>
+                </div>
               </div>
-              <div class="service-accordion-item">
-                <button class="service-item" type="button" aria-expanded="false">
-                  <span>Добровольная сертификация</span>
-                  <b><img src="assets/icons/plus-white-small.svg" alt="" aria-hidden="true" /></b>
-                </button>
-              </div>
-              <div class="service-accordion-item">
-                <button class="service-item" type="button" aria-expanded="false">
-                  <span>Сертификаты соответствия</span>
-                  <b><img src="assets/icons/plus-white-small.svg" alt="" aria-hidden="true" /></b>
-                </button>
-              </div>
-              <div class="service-accordion-item">
-                <button class="service-item" type="button" aria-expanded="false">
-                  <span>Техническая документация</span>
-                  <b><img src="assets/icons/plus-white-small.svg" alt="" aria-hidden="true" /></b>
-                </button>
-              </div>
-              <div class="service-accordion-item">
-                <button class="service-item" type="button" aria-expanded="false">
-                  <span>Декларации о соответствии</span>
-                  <b><img src="assets/icons/plus-white-small.svg" alt="" aria-hidden="true" /></b>
-                </button>
-              </div>
-              <div class="service-accordion-item">
-                <button class="service-item" type="button" aria-expanded="false">
-                  <span>Сертификаты ИСО (ISO)</span>
-                  <b><img src="assets/icons/plus-white-small.svg" alt="" aria-hidden="true" /></b>
-                </button>
-              </div>
-              <div class="service-accordion-item">
-                <button class="service-item" type="button" aria-expanded="false">
-                  <span>Сертификационные испытания</span>
-                  <b><img src="assets/icons/plus-white-small.svg" alt="" aria-hidden="true" /></b>
-                </button>
-              </div>
-              <div class="service-accordion-item">
-                <a class="service-item" href="#consultation">
-                  <span>Документы для маркетплейсов</span>
-                  <b><img class="service-arrow-icon" src="assets/icons/arrow-right-blue.svg" alt="" aria-hidden="true" /></b>
-                </a>
+              <div class="service-list-column">
+                <div class="service-accordion-item">
+                  <button class="service-item" type="button" aria-expanded="false">
+                    <span>Добровольная сертификация</span>
+                    <b><img src="assets/icons/plus-white-small.svg" alt="" aria-hidden="true" /></b>
+                  </button>
+                </div>
+                <div class="service-accordion-item">
+                  <button class="service-item" type="button" aria-expanded="false">
+                    <span>Техническая документация</span>
+                    <b><img src="assets/icons/plus-white-small.svg" alt="" aria-hidden="true" /></b>
+                  </button>
+                </div>
+                <div class="service-accordion-item">
+                  <button class="service-item" type="button" aria-expanded="false">
+                    <span>Сертификаты ИСО (ISO)</span>
+                    <b><img src="assets/icons/plus-white-small.svg" alt="" aria-hidden="true" /></b>
+                  </button>
+                </div>
+                <div class="service-accordion-item">
+                  <a class="service-item" href="#consultation">
+                    <span>Документы для маркетплейсов</span>
+                    <b><img class="service-arrow-icon" src="assets/icons/arrow-right-blue.svg" alt="" aria-hidden="true" /></b>
+                  </a>
+                </div>
               </div>
             </div>
           </div>
@@ -447,14 +467,14 @@
             <h3>Партнёрские лаборатории</h3>
             <div class="partner-logos">
               <div class="partner-lab-card">
-                <img src="assets/il-mskts.webp" alt="МСК ТС" />
+                <img src="assets/il-mskts.png" alt="МСК ТС" />
                 <span>Испытательная лаборатория<br />«МСК ТС»</span>
                 <a href="#" aria-label="Сайт лаборатории МСК ТС">
                   il-mskts.ru <span aria-hidden="true">↗</span>
                 </a>
               </div>
               <div class="partner-lab-card">
-                <img src="assets/il-biim-2.webp" alt="ИЛ БИИМ" />
+                <img src="assets/il-biim.png" alt="ИЛ БИИМ" />
                 <span>Испытательная лаборатория<br />«ИЛ БИИМ»</span>
                 <a href="#" aria-label="Сайт лаборатории ИЛ БИИМ">
                   ilbiim.clients.site <span aria-hidden="true">↗</span>
@@ -471,28 +491,27 @@
    <div class="process-intro-top">
     <h2>
      <span>
-      &Ocy;&tcy; &vcy;&acy;&shcy;&iecy;&jcy;
-      <br/>
-      &zcy;&acy;&yacy;&vcy;&kcy;&icy;
+      От вашей
+      заявки
      </span>
      <br/>
-     &dcy;&ocy; &gcy;&ocy;&tcy;&ocy;&vcy;&ycy;&khcy;
+     до готовых
      <br/>
-     &dcy;&ocy;&kcy;&ucy;&mcy;&iecy;&ncy;&tcy;&ocy;&vcy;
+     документов
     </h2>
     <p>
-     &Ocy;&tcy;&lcy;&acy;&zhcy;&iecy;&ncy;&ncy;&ycy;&jcy; &pcy;&rcy;&ocy;&tscy;&iecy;&scy;&scy; &icy; &scy;&ocy;&pcy;&rcy;&ocy;&vcy;&ocy;&zhcy;&dcy;&iecy;&ncy;&icy;&iecy; &pcy;&rcy;&ocy;&fcy;&icy;&lcy;&softcy;&ncy;&ocy;&gcy;&ocy; &ecy;&kcy;&scy;&pcy;&iecy;&rcy;&tcy;&acy; &pcy;&ocy;&mcy;&ocy;&gcy;&acy;&yucy;&tcy; &pcy;&rcy;&ocy;&jcy;&tcy;&icy; &ocy;&fcy;&ocy;&rcy;&mcy;&lcy;&iecy;&ncy;&icy;&iecy; &bcy;&iecy;&zcy; &lcy;&icy;&shcy;&ncy;&icy;&khcy; &zcy;&acy;&tcy;&rcy;&acy;&tcy; &icy; &zcy;&acy;&dcy;&iecy;&rcy;&zhcy;&iecy;&kcy;.
+     Отлаженный процесс и сопровождение профильного эксперта помогают пройти оформление без лишних задержек.
     </p>
    </div>
    <div class="process-contact">
     <h3>
-     &IEcy;&scy;&tcy;&softcy; &zcy;&acy;&dcy;&acy;&chcy;&acy; &pcy;&ocy; &scy;&iecy;&rcy;&tcy;&icy;&fcy;&icy;&kcy;&acy;&tscy;&icy;&icy;?
+     Есть задача по сертификации?
     </h3>
     <button class="button button-primary" data-open-application="" type="button">
-     &Ocy;&scy;&tcy;&acy;&vcy;&icy;&tcy;&softcy; &zcy;&acy;&yacy;&vcy;&kcy;&ucy;
+     Оставить заявку
     </button>
     <a href="tel:+78007076612">
-     <img alt="" aria-hidden="true" src="assets/icons/phone-black.svg"/>
+     <img alt="" aria-hidden="true" src="assets/icons/phone-blue-small.svg"/>
      8 (800) 707-66-12
     </a>
     <a href="mailto:info@sertex.org">
@@ -509,10 +528,10 @@
     <div class="process-step-card">
      <div>
       <h3>
-       &Acy;&ncy;&acy;&lcy;&icy;&zcy;&icy;&rcy;&ucy;&iecy;&mcy; &vcy;&acy;&shcy;&ucy; &pcy;&rcy;&ocy;&dcy;&ucy;&kcy;&tscy;&icy;&yucy;
+       Анализируем вашу продукцию
       </h3>
       <p>
-       &Icy;&zcy;&ucy;&chcy;&acy;&iecy;&mcy; &ocy;&pcy;&icy;&scy;&acy;&ncy;&icy;&iecy; &tcy;&ocy;&vcy;&acy;&rcy;&ocy;&vcy; &icy; &icy;&scy;&khcy;&ocy;&dcy;&ncy;&ycy;&iecy; &dcy;&ocy;&kcy;&ucy;&mcy;&iecy;&ncy;&tcy;&ycy;, &ucy;&tcy;&ocy;&chcy;&ncy;&yacy;&iecy;&mcy; &zcy;&acy;&dcy;&acy;&chcy;&ucy;.
+       Изучаем описание товаров и исходные документы, уточняем задачу.
       </p>
      </div>
      <img alt="" aria-hidden="true" class="process-icon" src="assets/icons/analyze.svg"/>
@@ -525,10 +544,10 @@
     <div class="process-step-card">
      <div>
       <h3>
-       &Ocy;&pcy;&rcy;&iecy;&dcy;&iecy;&lcy;&yacy;&iecy;&mcy; &scy;&khcy;&iecy;&mcy;&ucy; &icy; &ucy;&scy;&lcy;&ocy;&vcy;&icy;&yacy;
+       Определяем схему и условия
       </h3>
       <p>
-       &Vcy;&ycy;&yacy;&scy;&ncy;&yacy;&iecy;&mcy;, &kcy;&acy;&kcy;&ocy;&jcy; &dcy;&ocy;&kcy;&ucy;&mcy;&iecy;&ncy;&tcy; &ncy;&iecy;&ocy;&bcy;&khcy;&ocy;&dcy;&icy;&mcy;, &rcy;&acy;&scy;&scy;&chcy;&icy;&tcy;&ycy;&vcy;&acy;&iecy;&mcy; &scy;&tcy;&ocy;&icy;&mcy;&ocy;&scy;&tcy;&softcy; &icy; &scy;&rcy;&ocy;&kcy;&icy;, &zcy;&acy;&kcy;&lcy;&yucy;&chcy;&acy;&iecy;&mcy; &dcy;&ocy;&gcy;&ocy;&vcy;&ocy;&rcy;.
+       Выясняем, какой документ необходим, рассчитываем стоимость и сроки, заключаем договор.
       </p>
      </div>
      <img alt="" aria-hidden="true" class="process-icon" src="assets/icons/scheme.svg"/>
@@ -541,10 +560,10 @@
     <div class="process-step-card">
      <div>
       <h3>
-       &Pcy;&rcy;&ocy;&vcy;&ocy;&dcy;&icy;&mcy; &icy;&scy;&pcy;&ycy;&tcy;&acy;&ncy;&icy;&yacy; &icy; &ocy;&fcy;&ocy;&rcy;&mcy;&lcy;&iecy;&ncy;&icy;&iecy;
+       Проводим испытания и оформление
       </h3>
       <p>
-       &Pcy;&rcy;&icy; &ncy;&iecy;&ocy;&bcy;&khcy;&ocy;&dcy;&icy;&mcy;&ocy;&scy;&tcy;&icy; &ocy;&rcy;&gcy;&acy;&ncy;&icy;&zcy;&ucy;&iecy;&mcy; &ocy;&tcy;&bcy;&ocy;&rcy; &ocy;&bcy;&rcy;&acy;&zcy;&tscy;&ocy;&vcy; &icy; &icy;&scy;&pcy;&ycy;&tcy;&acy;&ncy;&icy;&yacy;, &gcy;&ocy;&tcy;&ocy;&vcy;&icy;&mcy; &icy; &rcy;&iecy;&gcy;&icy;&scy;&tcy;&rcy;&icy;&rcy;&ucy;&iecy;&mcy; &dcy;&ocy;&kcy;&ucy;&mcy;&iecy;&ncy;&tcy;&ycy;.
+       При необходимости организуем отбор образцов и испытания, готовим и регистрируем документы.
       </p>
      </div>
      <img alt="" aria-hidden="true" class="process-icon" src="assets/icons/testing.svg"/>
@@ -557,10 +576,10 @@
     <div class="process-step-card">
      <div>
       <h3>
-       &Bcy;&iecy;&scy;&pcy;&lcy;&acy;&tcy;&ncy;&ocy; &dcy;&ocy;&scy;&tcy;&acy;&vcy;&lcy;&yacy;&iecy;&mcy; &dcy;&ocy;&kcy;&ucy;&mcy;&iecy;&ncy;&tcy;&ycy;
+       Бесплатно доставляем документы
       </h3>
       <p>
-       &Vcy;&ycy; &pcy;&ocy;&lcy;&ucy;&chcy;&acy;&iecy;&tcy;&iecy; &dcy;&ocy;&kcy;&ucy;&mcy;&iecy;&ncy;&tcy;&ycy;, &pcy;&ocy;&yacy;&scy;&ncy;&iecy;&ncy;&icy;&yacy; &icy; &dcy;&acy;&ncy;&ncy;&ycy;&iecy; &dcy;&lcy;&yacy; &pcy;&rcy;&ocy;&vcy;&iecy;&rcy;&kcy;&icy; &vcy; &ocy;&fcy;&icy;&tscy;&icy;&acy;&lcy;&softcy;&ncy;&ocy;&mcy; &rcy;&iecy;&iecy;&scy;&tcy;&rcy;&iecy;.
+       Вы получаете документы, пояснения и данные для проверки в официальном реестре.
       </p>
      </div>
      <img alt="" aria-hidden="true" class="process-icon" src="assets/icons/documents.svg"/>
@@ -576,23 +595,23 @@
   <div class="section-heading heading-row">
    <div>
     <h2>
-     &Vcy;&acy;&shcy;&ucy; &zcy;&acy;&dcy;&acy;&chcy;&ucy; &vcy;&iecy;&dcy;&iocy;&tcy;
+     Вашу задачу ведёт
      <br/>
      <span>
-      &pcy;&rcy;&ocy;&fcy;&icy;&lcy;&softcy;&ncy;&ycy;&jcy; &ecy;&kcy;&scy;&pcy;&iecy;&rcy;&tcy;
+      профильный эксперт
      </span>
     </h2>
     <p class="experts-subtitle">
-     &Pcy;&ocy;&dcy;&kcy;&lcy;&yucy;&chcy;&acy;&iecy;&mcy; &scy;&pcy;&iecy;&tscy;&icy;&acy;&lcy;&icy;&scy;&tcy;&acy;, &kcy;&ocy;&tcy;&ocy;&rcy;&ycy;&jcy; &zcy;&ncy;&acy;&iecy;&tcy; &tcy;&rcy;&iecy;&bcy;&ocy;&vcy;&acy;&ncy;&icy;&yacy; &kcy; &vcy;&acy;&shcy;&iecy;&jcy;
+     Подключаем специалиста, который знает требования к вашей
      <br/>
-     &pcy;&rcy;&ocy;&dcy;&ucy;&kcy;&tscy;&icy;&icy; &icy; &scy;&ocy;&pcy;&rcy;&ocy;&vcy;&ocy;&zhcy;&dcy;&acy;&iecy;&tcy; &ocy;&fcy;&ocy;&rcy;&mcy;&lcy;&iecy;&ncy;&icy;&iecy; &dcy;&ocy;&kcy;&ucy;&mcy;&iecy;&ncy;&tcy;&ocy;&vcy;.
+     продукции и сопровождает оформление документов.
     </p>
    </div>
    <div class="slider-buttons">
-    <button aria-label="&Pcy;&rcy;&iecy;&dcy;&ycy;&dcy;&ucy;&shchcy;&icy;&iecy; &ecy;&kcy;&scy;&pcy;&iecy;&rcy;&tcy;&ycy;" class="expert-prev" type="button">
+    <button aria-label="Предыдущие эксперты" class="expert-prev" type="button">
      <img alt="" src="assets/icons/arrow-right-blue.svg"/>
     </button>
-    <button aria-label="&Scy;&lcy;&iecy;&dcy;&ucy;&yucy;&shchcy;&icy;&iecy; &ecy;&kcy;&scy;&pcy;&iecy;&rcy;&tcy;&ycy;" class="expert-next" type="button">
+    <button aria-label="Следующие эксперты" class="expert-next" type="button">
      <img alt="" src="assets/icons/arrow-right-blue.svg"/>
     </button>
    </div>
@@ -600,185 +619,192 @@
   <div class="expert-grid expert-slider">
    <article class="expert-card">
     <div class="expert-photo">
-     <img alt="&YUcy;&lcy;&icy;&yacy; &Mcy;&icy;&khcy;&acy;&jcy;&lcy;&ocy;&vcy;&ncy;&acy;" src="assets/experts/expert-iulia.png"/>
+     <img alt="Юлия Михайловна" src="assets/experts/expert-iulia.png"/>
     </div>
-    <span class="expert-experience">
-     &Ocy;&pcy;&ycy;&tcy; 9 &lcy;&iecy;&tcy;
-    </span>
     <h3>
-     &YUcy;&lcy;&icy;&yacy; &Mcy;&icy;&khcy;&acy;&jcy;&lcy;&ocy;&vcy;&ncy;&acy;
+     Юлия Михайловна
     </h3>
+    <span class="expert-experience">
+     Опыт 9 лет
+    </span>
     <ul class="expert-categories">
      <li>
       <img alt="" aria-hidden="true" src="assets/icons/arrow-double-down-right.svg"/>
-      &Mcy;&iecy;&bcy;&iecy;&lcy;&softcy;&ncy;&acy;&yacy; &pcy;&rcy;&ocy;&dcy;&ucy;&kcy;&tscy;&icy;&yacy; &icy; &icy;&ncy;&tcy;&iecy;&rcy;&softcy;&iecy;&rcy;&ncy;&ycy;&iecy; &tcy;&ocy;&vcy;&acy;&rcy;&ycy;
+      Мебельная продукция и интерьерные товары
      </li>
      <li>
       <img alt="" aria-hidden="true" src="assets/icons/arrow-double-down-right.svg"/>
-      &Mcy;&iecy;&bcy;&iecy;&lcy;&softcy;&ncy;&acy;&yacy; &pcy;&rcy;&ocy;&dcy;&ucy;&kcy;&tscy;&icy;&yacy;
+      Мебельная продукция
      </li>
     </ul>
     <ul class="expert-extra" hidden="">
      <li>
       <img alt="" aria-hidden="true" src="assets/icons/arrow-double-down-right.svg"/>
-      &Mcy;&acy;&tcy;&iecy;&rcy;&icy;&acy;&lcy;&ycy; &dcy;&lcy;&yacy; &icy;&ncy;&tcy;&iecy;&rcy;&softcy;&iecy;&rcy;&acy;
+      Материалы для интерьера
      </li>
      <li>
       <img alt="" aria-hidden="true" src="assets/icons/arrow-double-down-right.svg"/>
-      &Mcy;&iecy;&bcy;&iecy;&lcy;&softcy; &dcy;&lcy;&yacy; &dcy;&ocy;&mcy;&acy; &icy; &ocy;&fcy;&icy;&scy;&acy;
+      Мебель для дома и офиса
      </li>
     </ul>
     <button aria-expanded="false" class="expert-more" type="button">
-     + &IEcy;&shchcy;&iocy; 3 &kcy;&acy;&tcy;&iecy;&gcy;&ocy;&rcy;&icy;&icy;
+     + Ещё 3 категории
     </button>
    </article>
    <article class="expert-card">
     <div class="expert-photo">
-     <img alt="&Icy;&vcy;&acy;&ncy; &Acy;&lcy;&iecy;&kcy;&scy;&iecy;&iecy;&vcy;&icy;&chcy;" src="assets/experts/expert-ivan.png"/>
+     <img alt="Иван Алексеевич" src="assets/experts/expert-ivan.png"/>
     </div>
-    <span class="expert-experience">
-     &Ocy;&pcy;&ycy;&tcy; 12 &lcy;&iecy;&tcy;
-    </span>
     <h3>
-     &Icy;&vcy;&acy;&ncy; &Acy;&lcy;&iecy;&kcy;&scy;&iecy;&iecy;&vcy;&icy;&chcy;
+     Иван Алексеевич
     </h3>
+    <span class="expert-experience">
+     Опыт 12 лет
+    </span>
     <ul class="expert-categories">
      <li>
       <img alt="" aria-hidden="true" src="assets/icons/arrow-double-down-right.svg"/>
-      &Mcy;&iecy;&dcy;&icy;&tscy;&icy;&ncy;&scy;&kcy;&ocy;&iecy; &ocy;&bcy;&ocy;&rcy;&ucy;&dcy;&ocy;&vcy;&acy;&ncy;&icy;&iecy; &icy; &icy;&ncy;&scy;&tcy;&rcy;&ucy;&mcy;&iecy;&ncy;&tcy;&ycy;
+      Медицинское оборудование и инструменты
      </li>
      <li>
       <img alt="" aria-hidden="true" src="assets/icons/arrow-double-down-right.svg"/>
-      &Mcy;&iecy;&dcy;&icy;&tscy;&icy;&ncy;&scy;&kcy;&icy;&iecy; &icy;&zcy;&dcy;&iecy;&lcy;&icy;&yacy;
+      Медицинские изделия
      </li>
     </ul>
     <ul class="expert-extra" hidden="">
      <li>
       <img alt="" aria-hidden="true" src="assets/icons/arrow-double-down-right.svg"/>
-      &Rcy;&iecy;&gcy;&icy;&scy;&tcy;&rcy;&acy;&tscy;&icy;&ocy;&ncy;&ncy;&ycy;&iecy; &ucy;&dcy;&ocy;&scy;&tcy;&ocy;&vcy;&iecy;&rcy;&iecy;&ncy;&icy;&yacy;
+      Регистрационные удостоверения
      </li>
      <li>
       <img alt="" aria-hidden="true" src="assets/icons/arrow-double-down-right.svg"/>
-      &Icy;&scy;&pcy;&ycy;&tcy;&acy;&ncy;&icy;&yacy; &icy; &tcy;&iecy;&khcy;&ncy;&icy;&chcy;&iecy;&scy;&kcy;&acy;&yacy; &dcy;&ocy;&kcy;&ucy;&mcy;&iecy;&ncy;&tcy;&acy;&tscy;&icy;&yacy;
+      Испытания и техническая документация
      </li>
     </ul>
     <button aria-expanded="false" class="expert-more" type="button">
-     + &IEcy;&shchcy;&iocy; 3 &kcy;&acy;&tcy;&iecy;&gcy;&ocy;&rcy;&icy;&icy;
+     + Ещё 3 категории
     </button>
    </article>
    <article class="expert-card">
     <div class="expert-photo">
-     <img alt="&Icy;&lcy;&softcy;&yacy; &Acy;&ncy;&acy;&tcy;&ocy;&lcy;&softcy;&iecy;&vcy;&icy;&chcy;" src="assets/experts/expert-ilia.png"/>
+     <img alt="Илья Анатольевич" src="assets/experts/expert-ilia.png"/>
     </div>
-    <span class="expert-experience">
-     &Ocy;&pcy;&ycy;&tcy; 10 &lcy;&iecy;&tcy;
-    </span>
     <h3>
-     &Icy;&lcy;&softcy;&yacy; &Acy;&ncy;&acy;&tcy;&ocy;&lcy;&softcy;&iecy;&vcy;&icy;&chcy;
+     Илья Анатольевич
     </h3>
+    <span class="expert-experience">
+     Опыт 10 лет
+    </span>
     <ul class="expert-categories">
      <li>
       <img alt="" aria-hidden="true" src="assets/icons/arrow-double-down-right.svg"/>
-      &Pcy;&acy;&rcy;&fcy;&yucy;&mcy;&iecy;&rcy;&ncy;&ocy;-&kcy;&ocy;&scy;&mcy;&iecy;&tcy;&icy;&chcy;&iecy;&scy;&kcy;&acy;&yacy; &pcy;&rcy;&ocy;&dcy;&ucy;&kcy;&tscy;&icy;&yacy;
+      Парфюмерно-косметическая продукция
      </li>
      <li>
       <img alt="" aria-hidden="true" src="assets/icons/arrow-double-down-right.svg"/>
-      &Kcy;&ocy;&scy;&mcy;&iecy;&tcy;&icy;&kcy;&acy; &icy; &scy;&rcy;&iecy;&dcy;&scy;&tcy;&vcy;&acy; &gcy;&icy;&gcy;&icy;&iecy;&ncy;&ycy;
+      Косметика и средства гигиены
      </li>
     </ul>
     <ul class="expert-extra" hidden="">
      <li>
       <img alt="" aria-hidden="true" src="assets/icons/arrow-double-down-right.svg"/>
-      &Bcy;&ycy;&tcy;&ocy;&vcy;&acy;&yacy; &khcy;&icy;&mcy;&icy;&yacy;
+      Бытовая химия
      </li>
      <li>
       <img alt="" aria-hidden="true" src="assets/icons/arrow-double-down-right.svg"/>
-      &Scy;&vcy;&icy;&dcy;&iecy;&tcy;&iecy;&lcy;&softcy;&scy;&tcy;&vcy;&acy; &gcy;&ocy;&scy;&ucy;&dcy;&acy;&rcy;&scy;&tcy;&vcy;&iecy;&ncy;&ncy;&ocy;&jcy; &rcy;&iecy;&gcy;&icy;&scy;&tcy;&rcy;&acy;&tscy;&icy;&icy;
+      Свидетельства государственной регистрации
      </li>
     </ul>
     <button aria-expanded="false" class="expert-more" type="button">
-     + &IEcy;&shchcy;&iocy; 3 &kcy;&acy;&tcy;&iecy;&gcy;&ocy;&rcy;&icy;&icy;
+     + Ещё 3 категории
     </button>
    </article>
    <article class="expert-card">
     <div class="expert-photo">
-     <img alt="&IEcy;&lcy;&iecy;&ncy;&acy; &Icy;&gcy;&ocy;&rcy;&iecy;&vcy;&ncy;&acy;" src="assets/experts/expert-elena.png"/>
+     <img alt="Елена Игоревна" src="assets/experts/expert-elena.png"/>
     </div>
-    <span class="expert-experience">
-     &Ocy;&pcy;&ycy;&tcy; 9 &lcy;&iecy;&tcy;
-    </span>
     <h3>
-     &IEcy;&lcy;&iecy;&ncy;&acy; &Icy;&gcy;&ocy;&rcy;&iecy;&vcy;&ncy;&acy;
+     Елена Игоревна
     </h3>
+    <span class="expert-experience">
+     Опыт 9 лет
+    </span>
     <ul class="expert-categories">
      <li>
       <img alt="" aria-hidden="true" src="assets/icons/arrow-double-down-right.svg"/>
-      &Icy;&gcy;&rcy;&ucy;&shcy;&kcy;&icy; &icy; &dcy;&iecy;&tcy;&scy;&kcy;&acy;&yacy; &pcy;&rcy;&ocy;&dcy;&ucy;&kcy;&tscy;&icy;&yacy;
+      Игрушки и детская продукция
      </li>
      <li>
       <img alt="" aria-hidden="true" src="assets/icons/arrow-double-down-right.svg"/>
-      &Dcy;&iecy;&tcy;&scy;&kcy;&acy;&yacy; &mcy;&iecy;&bcy;&iecy;&lcy;&softcy;
+      Детская мебель
      </li>
     </ul>
     <ul class="expert-extra" hidden="">
      <li>
       <img alt="" aria-hidden="true" src="assets/icons/arrow-double-down-right.svg"/>
-      &Ocy;&dcy;&iecy;&zhcy;&dcy;&acy; &icy; &ocy;&bcy;&ucy;&vcy;&softcy; &dcy;&lcy;&yacy; &dcy;&iecy;&tcy;&iecy;&jcy;
+      Одежда и обувь для детей
      </li>
      <li>
       <img alt="" aria-hidden="true" src="assets/icons/arrow-double-down-right.svg"/>
-      &Tcy;&ocy;&vcy;&acy;&rcy;&ycy; &dcy;&lcy;&yacy; &ncy;&ocy;&vcy;&ocy;&rcy;&ocy;&zhcy;&dcy;&iocy;&ncy;&ncy;&ycy;&khcy;
+      Товары для новорождённых
      </li>
     </ul>
     <button aria-expanded="false" class="expert-more" type="button">
-     + &IEcy;&shchcy;&iocy; 3 &kcy;&acy;&tcy;&iecy;&gcy;&ocy;&rcy;&icy;&icy;
+     + Ещё 3 категории
     </button>
    </article>
    <article class="expert-card">
     <div class="expert-photo">
-     <img alt="&Acy;&ncy;&dcy;&rcy;&iecy;&jcy; &mdash; &ecy;&kcy;&scy;&pcy;&iecy;&rcy;&tcy; &pcy;&ocy; &scy;&iecy;&rcy;&tcy;&icy;&fcy;&icy;&kcy;&acy;&tscy;&icy;&icy;" src="assets/experts/expert-andrei.png"/>
+     <img alt="Андрей &mdash; эксперт по сертификации" src="assets/experts/expert-andrei.png"/>
     </div>
-    <span class="expert-experience">
-     &Ocy;&pcy;&ycy;&tcy; 11 &lcy;&iecy;&tcy;
-    </span>
     <h3>
-     &Acy;&ncy;&dcy;&rcy;&iecy;&jcy;
+     Андрей
     </h3>
+    <span class="expert-experience">
+     Опыт 11 лет
+    </span>
     <ul class="expert-categories">
      <li>
       <img alt="" aria-hidden="true" src="assets/icons/arrow-double-down-right.svg"/>
-      &Scy;&ocy;&pcy;&rcy;&ocy;&vcy;&ocy;&zhcy;&dcy;&iecy;&ncy;&icy;&iecy; &scy;&iecy;&rcy;&tcy;&icy;&fcy;&icy;&kcy;&acy;&tscy;&icy;&icy; &pcy;&rcy;&ocy;&dcy;&ucy;&kcy;&tscy;&icy;&icy;
+      Сопровождение сертификации продукции
      </li>
      <li>
       <img alt="" aria-hidden="true" src="assets/icons/arrow-double-down-right.svg"/>
-      &Icy;&mcy;&pcy;&ocy;&rcy;&tcy;&ncy;&acy;&yacy; &pcy;&rcy;&ocy;&dcy;&ucy;&kcy;&tscy;&icy;&yacy;
+      Импортная продукция
      </li>
     </ul>
     <ul class="expert-extra" hidden="">
      <li>
       <img alt="" aria-hidden="true" src="assets/icons/arrow-double-down-right.svg"/>
-      &Tcy;&iecy;&khcy;&ncy;&icy;&chcy;&iecy;&scy;&kcy;&acy;&yacy; &dcy;&ocy;&kcy;&ucy;&mcy;&iecy;&ncy;&tcy;&acy;&tscy;&icy;&yacy;
+      Техническая документация
      </li>
      <li>
       <img alt="" aria-hidden="true" src="assets/icons/arrow-double-down-right.svg"/>
-      &Scy;&iecy;&rcy;&tcy;&icy;&fcy;&icy;&kcy;&acy;&tscy;&icy;&yacy; &pcy;&ocy; &tcy;&rcy;&iecy;&bcy;&ocy;&vcy;&acy;&ncy;&icy;&yacy;&mcy; &IEcy;&Acy;&Ecy;&Scy;
+      Сертификация по требованиям ЕАЭС
      </li>
     </ul>
     <button aria-expanded="false" class="expert-more" type="button">
-     + &IEcy;&shchcy;&iocy; 3 &kcy;&acy;&tcy;&iecy;&gcy;&ocy;&rcy;&icy;&icy;
+     + Ещё 3 категории
     </button>
    </article>
    <article class="expert-card">
     <div class="expert-photo">
-     <img alt="&Pcy;&ocy;&lcy;&icy;&ncy;&acy; &Icy;&gcy;&ocy;&rcy;&iecy;&vcy;&ncy;&acy;" src="assets/experts/expert-polina.png"/>
+     <img alt="Полина Игоревна" src="assets/experts/expert-polina.png"/>
     </div>
     <h3>
-     &Pcy;&ocy;&lcy;&icy;&ncy;&acy; &Icy;&gcy;&ocy;&rcy;&iecy;&vcy;&ncy;&acy;
+     Полина Игоревна
     </h3>
+    <span class="expert-experience">
+     Опыт 8 лет
+    </span>
     <ul class="expert-categories">
      <li>
       <img alt="" aria-hidden="true" src="assets/icons/arrow-double-down-right.svg"/>
-      &Scy;&ocy;&pcy;&rcy;&ocy;&vcy;&ocy;&zhcy;&dcy;&iecy;&ncy;&icy;&iecy; &scy;&iecy;&rcy;&tcy;&icy;&fcy;&icy;&kcy;&acy;&tscy;&icy;&icy; &pcy;&rcy;&ocy;&dcy;&ucy;&kcy;&tscy;&icy;&icy;
+      Игрушки
+     </li>
+     <li>
+      <img alt="" aria-hidden="true" src="assets/icons/arrow-double-down-right.svg"/>
+      Легкая промышленность
      </li>
     </ul>
    </article>
@@ -792,78 +818,86 @@
   <div class="section-heading heading-row">
    <h2>
     <span>
-     &Ocy;&tcy;&zcy;&ycy;&vcy;&ycy; &icy; &rcy;&iecy;&kcy;&ocy;&mcy;&iecy;&ncy;&dcy;&acy;&tscy;&icy;&icy;
+     Отзывы и рекомендации
     </span>
     <br/>
-    &kcy;&lcy;&icy;&iecy;&ncy;&tcy;&ocy;&vcy;
+    клиентов
    </h2>
    <a class="button button-outline" href="#reviews">
-    &Vcy;&scy;&iecy; &ocy;&tcy;&zcy;&ycy;&vcy;&ycy;
+    Все отзывы
     <img alt="" class="button-icon" src="assets/icons/arrow-up-right-blue.svg"/>
    </a>
   </div>
   <div class="review-grid">
    <article class="review-card">
     <div class="review-meta">
-     <div aria-label="&Ocy;&tscy;&iecy;&ncy;&kcy;&acy; 5 &icy;&zcy; 5" class="stars">
-      &starf;&starf;&starf;&starf;&starf;
+     <div aria-label="Оценка 5 из 5" class="stars" role="img">
+      <img alt="" aria-hidden="true" src="assets/icons/star-yellow.svg"/>
+      <img alt="" aria-hidden="true" src="assets/icons/star-yellow.svg"/>
+      <img alt="" aria-hidden="true" src="assets/icons/star-yellow.svg"/>
+      <img alt="" aria-hidden="true" src="assets/icons/star-yellow.svg"/>
+      <img alt="" aria-hidden="true" src="assets/icons/star-yellow.svg"/>
      </div>
      <time datetime="2021-09-30">
       30.09.2021
      </time>
     </div>
     <strong class="review-company">
-     &Ocy;&Ocy;&Ocy; &laquo;&Scy;&tcy;&acy;&rcy;&tcy;-&Scy;&tcy;&rcy;&ocy;&jcy;&raquo;
+     ООО &laquo;Старт-Строй&raquo;
     </strong>
     <span class="review-position">
-     &Gcy;&iecy;&ncy;&iecy;&rcy;&acy;&lcy;&softcy;&ncy;&ycy;&jcy; &dcy;&icy;&rcy;&iecy;&kcy;&tcy;&ocy;&rcy; &Acy;. &Vcy;. &Pcy;&ocy;&vcy;&acy;&lcy;&yacy;&iecy;&vcy;
+     Генеральный директор А. В. Поваляев
     </span>
     <blockquote>
-     &Ocy;&bcy;&rcy;&acy;&tcy;&icy;&lcy;&acy;&scy;&softcy; &vcy; &ecy;&tcy;&ucy; &kcy;&ocy;&mcy;&pcy;&acy;&ncy;&icy;&yucy; &ncy;&iecy;&dcy;&acy;&vcy;&ncy;&ocy;, &kcy;&ocy;&gcy;&dcy;&acy; &rcy;&iecy;&shcy;&icy;&lcy;&acy; &ocy;&tcy;&kcy;&rcy;&ycy;&vcy;&acy;&tcy;&softcy; &scy;&ocy;&bcy;&scy;&tcy;&vcy;&iecy;&ncy;&ncy;&ycy;&jcy; &rcy;&iecy;&scy;&tcy;&ocy;&rcy;&acy;&ncy;, "&Scy;&IEcy;&Rcy;&Tcy;&IEcy;&Kcy;&Scy;" &pcy;&ocy;&mcy;&ocy;&gcy; &mcy;&ncy;&iecy; &pcy;&ocy;&lcy;&ucy;&chcy;&icy;&tcy;&softcy; &vcy;&scy;&iecy; &ncy;&iecy;&ocy;&bcy;&khcy;&ocy;&dcy;&icy;&mcy;&ycy;&iecy; &scy;&iecy;&rcy;&tcy;&icy;&fcy;&icy;&kcy;&acy;&tcy;&ycy; &dcy;&lcy;&yacy; &mcy;&ocy;&iecy;&gcy;&ocy; &bcy;&icy;&zcy;&ncy;&iecy;&scy;&acy;. &Ocy;&chcy;&iecy;&ncy;&softcy; &bcy;&lcy;&acy;&gcy;&ocy;&dcy;&acy;&rcy;&ncy;&acy; &zcy;&acy; &ocy;&pcy;&iecy;&rcy;&acy;&tcy;&icy;&vcy;&ncy;&ocy;&scy;&tcy;&softcy;, &pcy;&rcy;&ocy;&fcy;&iecy;&scy;&scy;&icy;&ocy;&ncy;&acy;&lcy;&icy;&zcy;&mcy; &icy; &vcy;&ncy;&icy;&mcy;&acy;&tcy;&iecy;&lcy;&softcy;&ncy;&ocy;&iecy; &ocy;&tcy;&ncy;&ocy;&shcy;&iecy;&ncy;&icy;&iecy; &kcy; &kcy;&lcy;&icy;&iecy;&ncy;&tcy;&acy;&mcy;, &scy;&ocy;&tcy;&rcy;&ucy;&dcy;&ncy;&icy;&kcy;&icy; &vcy;&scy;&iocy; &vcy;&ncy;&icy;&mcy;&acy;&tcy;&iecy;&lcy;&softcy;&ncy;&ocy; &vcy;&ycy;&scy;&lcy;&ucy;&shcy;&acy;&lcy;&icy; &icy; &pcy;&rcy;&ocy;&vcy;&iecy;&lcy;&icy; &kcy;&ocy;&ncy;&scy;&ucy;&lcy;&softcy;&tcy;&acy;&tscy;&icy;&yucy; &pcy;&ocy; &vcy;&scy;&iecy;&mcy; &vcy;&ocy;&pcy;&rcy;&ocy;&scy;&acy;&mcy;. &Vcy;&scy;&iecy;&mcy; &rcy;&iecy;&kcy;&ocy;&mcy;&iecy;&ncy;&dcy;&ucy;&yucy; &ocy;&bcy;&rcy;&acy;&shchcy;&acy;&tcy;&softcy;&scy;&yacy; &kcy; &ncy;&icy;&mcy;!
+     Обратилась в эту компанию недавно, когда решила открывать собственный ресторан, "СЕРТЕКС" помог мне получить все необходимые сертификаты для моего бизнеса. Очень благодарна за оперативность, профессионализм и внимательное отношение к клиентам, сотрудники всё внимательно выслушали и провели консультацию по всем вопросам. Всем рекомендую обращаться к ним!
     </blockquote>
     <button class="review-more" data-open-review-text="" type="button">
-     &CHcy;&icy;&tcy;&acy;&tcy;&softcy; &pcy;&ocy;&lcy;&ncy;&ocy;&scy;&tcy;&softcy;&yucy;
+     Читать полностью
      <img alt="" src="assets/icons/arrow-up-right-dark-grey-small.svg"/>
     </button>
    </article>
    <article class="review-card">
     <div class="review-meta">
-     <div aria-label="&Ocy;&tscy;&iecy;&ncy;&kcy;&acy; 5 &icy;&zcy; 5" class="stars">
-      &starf;&starf;&starf;&starf;&starf;
+     <div aria-label="Оценка 5 из 5" class="stars" role="img">
+      <img alt="" aria-hidden="true" src="assets/icons/star-yellow.svg"/>
+      <img alt="" aria-hidden="true" src="assets/icons/star-yellow.svg"/>
+      <img alt="" aria-hidden="true" src="assets/icons/star-yellow.svg"/>
+      <img alt="" aria-hidden="true" src="assets/icons/star-yellow.svg"/>
+      <img alt="" aria-hidden="true" src="assets/icons/star-yellow.svg"/>
      </div>
      <time datetime="2021-09-30">
       30.09.2021
      </time>
     </div>
     <strong class="review-company">
-     &Ocy;&Ocy;&Ocy; &laquo;&Fcy;&ocy;&rcy;&tcy;-&Ncy; &KHcy;&KHcy;I&raquo;
+     ООО &laquo;Форт-Н ХХI&raquo;
     </strong>
     <span class="review-position">
-     &Gcy;&iecy;&ncy;&iecy;&rcy;&acy;&lcy;&softcy;&ncy;&ycy;&jcy; &dcy;&icy;&rcy;&iecy;&kcy;&tcy;&ocy;&rcy; &Tcy;&acy;&tcy;&softcy;&yacy;&ncy;&acy; &Acy;&lcy;&acy;&iecy;&vcy;&acy;
+     Генеральный директор Татьяна Алаева
     </span>
     <blockquote>
-     &Ncy;&iecy;&mcy;&ncy;&ocy;&gcy;&ocy; &pcy;&rcy;&iecy;&dcy;&scy;&tcy;&acy;&vcy;&lcy;&yucy;&scy;&softcy;. &Fcy;&icy;&rcy;&mcy;&acy; &Ocy;&Ocy;&Ocy; &laquo;&Fcy;&ocy;&rcy;&tcy;-&Ncy; &KHcy;&KHcy;I&raquo; &ndash; &vcy;&iecy;&dcy;&ucy;&shchcy;&icy;&jcy; . &Scy;&iecy;&rcy;&tcy;&iecy;&kcy;&scy; - &ecy;&tcy;&ocy; &ocy;&pcy;&iecy;&rcy;&acy;&tcy;&icy;&vcy;&ncy;&ocy;. &Kcy;&acy;&kcy;&icy;&iecy; &zhcy;&iecy; &vcy;&acy;&shcy;&icy; &scy;&pcy;&iecy;&tscy;&icy;&acy;&lcy;&icy;&scy;&tcy;&ycy; &ucy;&mcy;&ncy;&iecy;&ncy;&softcy;&kcy;&icy;&iecy;, &kcy;&ocy;&mcy;&pcy;&iecy;&tcy;&iecy;&ncy;&tcy;&ncy;&ycy;&iecy;, &gcy;&rcy;&acy;&mcy;&ocy;&tcy;&ncy;&ycy;&iecy;, &ocy;&pcy;&iecy;&rcy;&acy;&tcy;&icy;&vcy;&ncy;&ycy;&iecy;, &vcy;&iecy;&zhcy;&lcy;&icy;&vcy;&ycy;&iecy;!!! &Rcy;&acy;&zcy;&rcy;&iecy;&shcy;&icy;&tcy;&iecy; &scy;&kcy;&acy;&zcy;&acy;&tcy;&softcy; &ocy;&tcy;&dcy;&iecy;&lcy;&softcy;&ncy;&ocy;&iecy; &scy;&pcy;&acy;&scy;&icy;&bcy;&ocy; &icy; &vcy;&ycy;&rcy;&acy;&zcy;&icy;&tcy;&softcy; &ocy;&gcy;&rcy;&ocy;&mcy;&ncy;&ucy;&yucy; &bcy;&lcy;&acy;&gcy;&ocy;&dcy;&acy;&rcy;&ncy;&ocy;&scy;&tcy;&softcy; &ecy;&kcy;&scy;&pcy;&iecy;&rcy;&tcy;&ucy; - &zcy;&acy;&yucy;&shcy;&kcy;&iecy; &Lcy;&iecy;&vcy;&icy;&tscy;&kcy;&ocy;&jcy; &IEcy;&lcy;&iecy;&ncy;&iecy; &Icy;&gcy;&ocy;&rcy;&iecy;&vcy;&ncy;&iecy;. &IEcy;&lcy;&iecy;&ncy;&acy; &vcy;&scy;&iecy;&gcy;&dcy;&acy; &pcy;&rcy;&icy;&dcy;&iecy;&tcy; &ncy;&acy; &pcy;&ocy;&mcy;&ocy;&shchcy;&softcy; &vcy; &lcy;&yucy;&bcy;&ocy;&jcy; &scy;&lcy;&ocy;&zhcy;&ncy;&ocy;&jcy; &scy;&icy;&tcy;&ucy;&acy;&tscy;&icy;&icy;.
+     Немного представлюсь. Фирма ООО &laquo;Форт-Н ХХI&raquo; &ndash; ведущий . Сертекс - это оперативно. Какие же ваши специалисты умненькие, компетентные, грамотные, оперативные, вежливые!!! Разрешите сказать отдельное спасибо и выразить огромную благодарность эксперту - заюшке Левицкой Елене Игоревне. Елена всегда придет на помощь в любой сложной ситуации.
     </blockquote>
     <button class="review-more" data-open-review-letter="" type="button">
      <img alt="" class="review-doc-icon" src="assets/icons/document-blue-small.svg"/>
-     &Bcy;&lcy;&acy;&gcy;&ocy;&dcy;&acy;&rcy;&scy;&tcy;&vcy;&iecy;&ncy;&ncy;&ocy;&iecy; &pcy;&icy;&scy;&softcy;&mcy;&ocy;
+     Благодарственное письмо
      <img alt="" src="assets/icons/arrow-up-right-dark-grey-small.svg"/>
     </button>
    </article>
   </div>
   <div class="reviews-bottom-action">
    <a class="button button-outline" href="#reviews">
-    &Vcy;&scy;&iecy; &ocy;&tcy;&zcy;&ycy;&vcy;&ycy;
+    Все отзывы
     <img alt="" aria-hidden="true" class="button-icon" src="assets/icons/arrow-up-right-blue.svg"/>
    </a>
   </div>
-  <div aria-label="&Pcy;&lcy;&ocy;&shchcy;&acy;&dcy;&kcy;&icy; &scy; &ocy;&tcy;&zcy;&ycy;&vcy;&acy;&mcy;&icy; &kcy;&lcy;&icy;&iecy;&ncy;&tcy;&ocy;&vcy;" class="review-platforms">
+  <div aria-label="Площадки с отзывами клиентов" class="review-platforms">
    <div>
     <strong>
      4,9
      <img alt="" src="assets/icons/star-yellow.svg"/>
     </strong>
-    <img alt="&YAcy;&ncy;&dcy;&iecy;&kcy;&scy;" src="assets/icons/yandex-logo.svg"/>
+    <img alt="Яндекс" src="assets/icons/yandex-logo.svg"/>
    </div>
    <div>
     <strong>
@@ -877,7 +911,7 @@
      5,0
      <img alt="" src="assets/icons/star-yellow.svg"/>
     </strong>
-    <img alt="2&Gcy;&Icy;&Scy;" src="assets/icons/2gis-logo.svg"/>
+    <img alt="2ГИС" src="assets/icons/2gis-logo.svg"/>
    </div>
    <div>
     <strong>
@@ -1294,7 +1328,13 @@
     <button class="modal-close" type="button" aria-label="Закрыть" data-close-modal>×</button>
     <div class="review-modal-header">
       <div class="review-meta">
-        <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+        <div class="stars" aria-label="Оценка 5 из 5" role="img">
+          <img src="assets/icons/star-yellow.svg" alt="" aria-hidden="true" />
+          <img src="assets/icons/star-yellow.svg" alt="" aria-hidden="true" />
+          <img src="assets/icons/star-yellow.svg" alt="" aria-hidden="true" />
+          <img src="assets/icons/star-yellow.svg" alt="" aria-hidden="true" />
+          <img src="assets/icons/star-yellow.svg" alt="" aria-hidden="true" />
+        </div>
         <time datetime="2021-09-30">30.09.2021</time>
       </div>
       <h2 class="review-modal-company" id="review-text-title">ООО «Старт-Строй»</h2>
@@ -1318,7 +1358,13 @@
     <button class="modal-close" type="button" aria-label="Закрыть" data-close-modal>×</button>
     <div class="review-modal-header">
       <div class="review-meta">
-        <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+        <div class="stars" aria-label="Оценка 5 из 5" role="img">
+          <img src="assets/icons/star-yellow.svg" alt="" aria-hidden="true" />
+          <img src="assets/icons/star-yellow.svg" alt="" aria-hidden="true" />
+          <img src="assets/icons/star-yellow.svg" alt="" aria-hidden="true" />
+          <img src="assets/icons/star-yellow.svg" alt="" aria-hidden="true" />
+          <img src="assets/icons/star-yellow.svg" alt="" aria-hidden="true" />
+        </div>
         <time datetime="2021-09-30">30.09.2021</time>
       </div>
       <h2 class="review-modal-company" id="review-letter-title">ООО «Форт-Н ХХI»</h2>
