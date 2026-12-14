@@ -168,12 +168,14 @@ $(function () {
       .removeClass("open")
       .find("> button")
       .attr("aria-expanded", "false")
-      .find("span")
-      .text("+");
+      .find(".accordion-icon")
+      .attr("src", "assets/icons/plus-blue.svg");
 
     if (willOpen) {
       $item.addClass("open");
-      $button.attr("aria-expanded", "true").find("span").text("−");
+      $button.attr("aria-expanded", "true")
+        .find(".accordion-icon")
+        .attr("src", "assets/icons/minus-blue.svg");
     }
   });
 

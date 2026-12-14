@@ -797,7 +797,7 @@ textarea:focus-visible {
   display: flex;
   min-width: 190px;
   flex-direction: column;
-  gap: 4px;
+  gap: 1px;
   border-radius: 16px;
   padding: 12px;
   background: var(--white);
@@ -806,6 +806,17 @@ textarea:focus-visible {
   visibility: hidden;
   transform: translateY(-10px);
   transition: opacity 200ms ease, transform 200ms ease, visibility 200ms ease;
+}
+
+.nav-dropdown-toggle .nav-dropdown-arrow {
+  width: 12px;
+  height: 12px;
+  transition: transform 180ms ease;
+}
+
+.nav-dropdown:hover .nav-dropdown-toggle .nav-dropdown-arrow,
+.nav-dropdown:focus-within .nav-dropdown-toggle .nav-dropdown-arrow {
+  transform: rotate(180deg);
 }
 
 .nav-dropdown:hover .nav-dropdown-card {
@@ -1383,7 +1394,7 @@ textarea:focus-visible {
 .consultation-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 56px;
+  gap: 54px;
 }
 
 .consultation-copy {
@@ -1448,7 +1459,6 @@ textarea:focus-visible {
 .consent {
   display: flex !important;
   flex-direction: row !important;
-  align-items: center;
   gap: 9px !important;
   color: #dde3ef !important;
   font-size: 12px !important;
@@ -1507,7 +1517,7 @@ textarea:focus-visible {
   margin-bottom: 30px;
   color: rgb(255 255 255 / 74%);
   font-size: 16px;
-  line-height: 1.55;
+  line-height: 1.545;
 }
 
 .about-intro .button {
@@ -1751,6 +1761,12 @@ textarea:focus-visible {
   border-radius: 8px;
   padding: 14px 32px;
   font-size: 15px;
+}
+
+@media (min-width: 1161px) {
+  .process-contact .button {
+    font-size: 16px;
+  }
 }
 
 .process-contact > a {
@@ -2156,7 +2172,7 @@ textarea:focus-visible {
   height: 56px;
   border-color: #1961cc;
   border-radius: 6px;
-  padding: 18px 26px;
+  padding: 18px 20px;
   font-family: "Onest", sans-serif;
   font-size: 16px;
   line-height: 22px;
@@ -2253,17 +2269,16 @@ textarea:focus-visible {
 .review-more {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 17px;
   margin-top: auto;
-  width: 100%;
-  height: 70px;
+  min-width: 208px;
+  height: 52px;
   justify-content: space-between;
-  gap: 12px;
-  border-radius: 24px;
+  border-radius: 6px;
   padding: 12px 24px;
   background: var(--white);
-  color: #171717;
-  font-size: 16px;
+  color: #3C4E67;
+  font-size: 15px;
   font-weight: 400;
   line-height: 16.8px;
   transition: color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
@@ -2286,12 +2301,13 @@ textarea:focus-visible {
 }
 
 .review-more img.review-doc-icon {
-  width: 17px;
-  height: 17px;
-  flex: 0 0 17px;
+  width: 28px;
+  height: 28px;
+  flex: 0 0 28px;
   border-radius: 0;
   padding: 0;
   background: transparent;
+  margin-right: 7px;
 }
 
 /* Площадки с отзывами */
@@ -2316,21 +2332,18 @@ textarea:focus-visible {
   background: #fff;
 }
 
-.review-platforms > div + div::before {
+.review-platforms > div::before {
   position: absolute;
-  top: 6px;
+  top: 0;
   bottom: 6px;
   left: 0;
   width: 1px;
   background: #dce3eb;
   content: "";
+  height: 100%;
 }
 
 /* Крайние разделители замыкают ряд рейтинговых площадок, как в макете. */
-.review-platforms > div:first-child::before {
-  left: 0;
-}
-
 .review-platforms > div:last-child::after {
   position: absolute;
   top: 6px;
@@ -2339,6 +2352,14 @@ textarea:focus-visible {
   width: 1px;
   background: #dce3eb;
   content: "";
+}
+
+.review-platforms > div:nth-child(3) > img {
+  height: 26px;
+}
+
+.review-platforms > div:nth-child(4) > img {
+  height: 22px;
 }
 
 .review-platforms > div > img {
@@ -2376,7 +2397,7 @@ textarea:focus-visible {
   display: grid;
   grid-template-columns: minmax(320px, 0.72fr) minmax(0, 1.28fr);
   align-items: start;
-  gap: clamp(36px, 5vw, 72px);
+  gap: 36px;
 }
 
 .faq-left h2 {
@@ -2395,7 +2416,7 @@ textarea:focus-visible {
   flex-direction: column;
   align-items: flex-start;
   border-radius: 20px;
-  padding: 40px;
+  padding: 41px 40px;
   background: var(--white);
 }
 
@@ -2434,7 +2455,7 @@ textarea:focus-visible {
 .faq-contact {
   display: inline-flex;
   align-items: center;
-  gap: 9px;
+  gap: 6px;
   color: var(--navy);
   font-size: 19px;
   font-weight: 400;
@@ -2450,6 +2471,7 @@ textarea:focus-visible {
   width: 18px;
   height: 18px;
   object-fit: contain;
+  transform: rotate(-90deg);
 }
 
 /* Аккордеон */
@@ -2484,12 +2506,10 @@ textarea:focus-visible {
   color: var(--blue);
 }
 
-.accordion-item > button span {
+.accordion-item > button .accordion-icon {
   flex: 0 0 auto;
-  color: var(--blue);
-  font-size: 28px;
-  font-weight: 300;
-  line-height: 1;
+  width: 24px;
+  height: 24px;
 }
 
 .accordion-content {
@@ -2518,6 +2538,7 @@ textarea:focus-visible {
 .articles-section {
   position: relative;
   z-index: 1;
+  overflow: hidden;
   width: 100%;
   max-width: none;
   margin: 0 0 42px;
@@ -2594,13 +2615,13 @@ textarea:focus-visible {
   padding: 0;
   background: transparent;
   color: var(--blue);
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 400;
   line-height: 1.3;
 }
 
 .article-card h3 {
-  margin-bottom: 14px;
+  margin-bottom: 16px;
   color: var(--navy);
   font-size: 19px;
   font-weight: 400;
@@ -2616,36 +2637,25 @@ textarea:focus-visible {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 18px;
-  margin-top: auto;
+  gap: 24px;
+  margin-top: 0;
   margin-bottom: 0;
   color: #8290a0;
-  font-size: 13.5px;
+  font-size: 14px;
   line-height: 1.2;
+  opacity: 0.6;
 }
 
 .article-meta span {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
 }
 
 .article-meta img {
-  width: 14px;
-  height: 14px;
+  width: 18px;
+  height: 18px;
   object-fit: contain;
-}
-
-/* Иконка часов перед временем чтения */
-.article-meta .meta-time::before {
-  width: 14px;
-  height: 14px;
-  border: 1.4px solid #8290a0;
-  border-radius: 50%;
-  background:
-    linear-gradient(#8290a0, #8290a0) 50% 35% / 1.4px 4px no-repeat,
-    linear-gradient(#8290a0, #8290a0) 62% 55% / 3px 1.4px no-repeat;
-  content: "";
 }
 
 /* Новости справа */
@@ -2675,19 +2685,14 @@ textarea:focus-visible {
 .news-items a {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
   border-bottom: 1px solid #e3ebf5;
-  padding: 18px 0;
+  padding: 24px 0;
   transition: color 180ms ease;
 }
 
 .news-items a:first-child {
   padding-top: 8px;
-}
-
-.news-items a:last-child {
-  border-bottom: 0;
-  padding-bottom: 0;
 }
 
 .news-items a strong {
@@ -2712,8 +2717,8 @@ textarea:focus-visible {
 }
 
 .news-date img {
-  width: 14px;
-  height: 14px;
+  width: 18px;
+  height: 18px;
   object-fit: contain;
 }
 
@@ -2756,7 +2761,6 @@ textarea:focus-visible {
 .bottom-cta-form-col {
   display: flex;
   flex-direction: column;
-  justify-content: center;
 }
 
 .bottom-cta h2 {
@@ -2822,7 +2826,7 @@ textarea:focus-visible {
 }
 
 .bottom-cta .consent a {
-  color: #5e7495;
+  color: #144ca2;
   text-decoration: underline;
   text-underline-offset: 2px;
 }
@@ -2857,19 +2861,17 @@ textarea:focus-visible {
 }
 
 .consult-card li {
-  position: relative;
-  padding-left: 22px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
 }
 
-.consult-card li::before {
-  position: absolute;
-  top: 0;
-  left: 0;
-  color: var(--blue);
-  font-size: 16px;
-  font-weight: 500;
-  line-height: 1.35;
-  content: "»";
+.consult-list-icon {
+  width: 12px;
+  height: 12px;
+  flex: 0 0 12px;
+  margin-top: 9px;
+  object-fit: contain;
 }
 
 /* Мини-карточка консультанта внизу */
@@ -2886,7 +2888,7 @@ textarea:focus-visible {
   height: 64px;
   flex: 0 0 64px;
   border-radius: 50%;
-  background: #dfe7f2;
+  background: #fff;
   object-fit: cover;
   object-position: top center;
 }
@@ -3094,11 +3096,16 @@ textarea:focus-visible {
   flex-wrap: wrap;
   align-items: center;
   justify-content: flex-end;
-  gap: 10px;
+  gap: 0 12px;
+  font-size: 15px;
+  line-height: 19px;
 }
 
 .footer-legal a {
-  color: #1961CC;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #1961cc;
   transition: color 180ms ease;
 }
 
@@ -3107,7 +3114,15 @@ textarea:focus-visible {
 }
 
 .footer-legal span {
-  color: rgb(255 255 255 / 35%);
+  color: #1961cc;
+}
+
+.footer-legal-icon {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  flex: 0 0 12px;
+  object-fit: contain;
 }
 
 /* ==========================================================================
@@ -3232,7 +3247,7 @@ textarea:focus-visible {
 .application-form {
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 18px;
   margin-top: 0;
 }
 
@@ -3250,9 +3265,12 @@ textarea:focus-visible {
 
 .application-form .button {
   width: 100%;
-  min-height: 54px;
-  margin-top: 4px;
-  border-radius: 10px;
+  min-height: 52px;
+  margin-top: 0;
+  border-radius: 6px;
+  justify-content: center;
+  padding: 12px 24px;
+  gap: 15px;
   font-size: 16px;
 }
 
@@ -3282,14 +3300,14 @@ textarea:focus-visible {
 .application-dialog {
   width: min(560px, 100%);
   border-radius: 24px;
-  padding: 44px 42px 38px;
+  padding: 40px;
 }
 
 .application-dialog .modal-close {
-  top: 22px;
-  right: 22px;
-  width: 36px;
-  height: 36px;
+  top: 20px;
+  right: 20px;
+  width: 40px;
+  height: 40px;
   background: #f2f6fb;
   color: #5e7495;
   font-size: 22px;
@@ -3297,35 +3315,41 @@ textarea:focus-visible {
 }
 
 .application-dialog h2 {
-  margin: 0 40px 12px 0;
+  margin: 0 40px 10px 0;
   color: var(--text);
-  font-size: 32px;
+  font-size: 28px;
   font-weight: 400;
-  line-height: 1.15;
+  line-height: 1.2;
 }
 
 .application-form-wrap > p {
   max-width: 410px;
-  margin: 0 0 28px;
+  margin: 0 0 32px;
   color: #7c8da1;
-  font-size: 16px;
-  line-height: 1.4;
+  font-size: 17px;
+  line-height: 1.5;
 }
 
 .application-form input:not([type="checkbox"]),
 .application-form textarea {
   width: 100%;
   border: 1px solid transparent;
-  border-radius: 10px;
-  padding: 16px 20px;
-  background: #f2f6fb;
+  border-radius: 4px;
+  padding: 15px 12px;
+  background: #f0f3f8;
   color: var(--text);
-  font-size: 15px;
+  font-size: 16px;
   transition: border-color 180ms ease, background-color 180ms ease;
 }
 
 .application-form input:not([type="checkbox"]) {
   height: 54px;
+}
+
+.application-form textarea {
+  min-height: 78px;
+  height: 78px;
+  padding-block: 15px;
 }
 
 .application-form input::placeholder,
@@ -3340,34 +3364,9 @@ textarea:focus-visible {
   outline: none;
 }
 
-/* Плейсхолдер "Телефон *" с красной звёздочкой */
-.required-input-wrap {
-  position: relative;
-}
-
-.required-input-wrap .custom-placeholder {
-  position: absolute;
-  top: 50%;
-  left: 20px;
-  color: #5e7495;
-  font-size: 15px;
-  pointer-events: none;
-  transform: translateY(-50%);
-}
-
-.required-input-wrap .custom-placeholder b {
-  color: #e53935;
-  font-weight: 400;
-}
-
-.required-input-wrap input:focus + .custom-placeholder,
-.required-input-wrap input:not(:placeholder-shown) + .custom-placeholder {
-  display: none;
-}
-
 .application-form .consent {
   align-items: flex-start !important;
-  margin-top: 4px;
+  margin-top: 2px;
   color: #8290a0 !important;
   font-size: 12px !important;
   line-height: 1.38;
@@ -3389,16 +3388,16 @@ textarea:focus-visible {
 
 /* === Модальное окно детальной услуги (Десктоп и Планшет) === */
 .service-detail-dialog {
-  width: min(740px, 100%);
-  border-radius: 24px;
-  padding: 46px 48px 44px;
+  width: min(800px, 100%);
+  border-radius: 32px;
+  padding: 40px 20px 40px 40px;
 }
 
 .service-detail-dialog .modal-close {
-  top: 24px;
-  right: 24px;
-  width: 38px;
-  height: 38px;
+  top: 20px;
+  right: 20px;
+  width: 40px;
+  height: 40px;
   background: #f2f6fb;
   color: #5e7495;
   font-size: 22px;
@@ -3406,49 +3405,50 @@ textarea:focus-visible {
 }
 
 .service-detail-dialog h2 {
-  max-width: 560px;
-  margin: 0 44px 28px 0;
-  color: var(--text);
-  font-size: 32px;
+  max-width: 676px;
+  margin: 0 44px 35px 0;
+  color: #171717;
+  font-size: 28px;
   font-weight: 400;
-  line-height: 1.18;
+  line-height: 1.1;
 }
 
 .service-sublist {
-  margin: 0 0 32px;
+  margin: 0 20px 32px 0;
   padding: 0;
   list-style: none;
 }
 
 .service-sublist li {
-  border-bottom: 1px solid #edf1f7;
-}
-
-.service-sublist li:last-child {
-  border-bottom: 0;
+  border-bottom: 1px solid #dde3ef;
 }
 
 .service-sublist a {
   display: flex;
-  min-height: 62px;
+  min-height: 58px;
   align-items: center;
   gap: 16px;
-  padding: 15px 4px;
-  color: var(--text);
-  font-size: 16.5px;
+  padding: 4px 14px 4px 0;
+  color: #171717;
+  font-size: 18px;
   font-weight: 400;
-  line-height: 1.38;
+  line-height: 1.4;
   transition: color 180ms ease;
 }
 
 .service-sublist a:hover {
-  color: var(--blue);
+  color: #171717;
+}
+
+.service-detail-dialog .service-sublist a,
+.service-detail-dialog .service-sublist a:hover {
+  color: #171717;
 }
 
 .service-sublist .sublist-doc-icon {
-  width: 20px;
-  height: 20px;
-  flex: 0 0 20px;
+  width: 26px;
+  height: 26px;
+  flex: 0 0 26px;
   object-fit: contain;
 }
 
@@ -3469,24 +3469,38 @@ textarea:focus-visible {
 }
 
 .service-detail-cta {
-  min-height: 52px;
-  border-radius: 8px;
-  padding: 14px 28px;
-  font-size: 15.5px;
+  width: 252px;
+  min-height: 56px;
+  border-radius: 6px;
+  padding: 18px 20px;
+  font-size: 16px;
+  color: #fff;
+}
+
+.service-detail-dialog .service-detail-cta img {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  object-fit: contain;
+}
+
+.service-detail-dialog .service-detail-cta,
+.service-detail-dialog .service-detail-cta:hover {
+  color: #fff;
 }
 
 /* === Попап "Не нашли нужную информацию?" (Десктоп) === */
 .question-dialog {
-  width: min(820px, 100%);
-  border-radius: 24px;
-  padding: 52px 48px 46px;
+  width: min(794px, 100%);
+  border-radius: 32px;
+  padding: 37px 20px 37px 40px;
 }
 
 .question-dialog .modal-close {
-  top: 22px;
-  right: 22px;
-  width: 38px;
-  height: 38px;
+  top: 20px;
+  right: 20px;
+  width: 40px;
+  height: 40px;
   background: #f2f6fb;
   color: #5e7495;
   font-size: 22px;
@@ -3495,7 +3509,7 @@ textarea:focus-visible {
 
 .question-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1.35fr) 236px;
+  grid-template-columns: 414px 248px;
   align-items: stretch;
   gap: 32px;
 }
@@ -3507,36 +3521,36 @@ textarea:focus-visible {
 }
 
 .question-main h2 {
-  margin: 0 0 14px;
+  margin: 0 0 12px;
   color: var(--text);
-  font-size: 32px;
+  font-size: 28px;
   font-weight: 400;
-  line-height: 1.15;
+  line-height: 1.1;
 }
 
 .question-subtitle {
-  max-width: 410px;
-  margin: 0 0 28px;
-  color: #7c8da1;
-  font-size: 16px;
-  line-height: 1.45;
+  max-width: 414px;
+  margin: 0 0 32px;
+  color: #3c4e67;
+  font-size: 17px;
+  line-height: 1.5;
 }
 
 .question-form {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
+  gap: 16px;
 }
 
 .question-form input:not([type="checkbox"]) {
   width: 100%;
-  height: 54px;
+  height: 56px;
   border: 1px solid transparent;
-  border-radius: 10px;
-  padding: 0 18px;
+  border-radius: 12px;
+  padding: 0 16px;
   background: #f2f6fb;
   color: var(--text);
-  font-size: 15px;
+  font-size: 16px;
   transition: border-color 180ms ease, background-color 180ms ease;
 }
 
@@ -3550,15 +3564,10 @@ textarea:focus-visible {
   outline: none;
 }
 
-.question-form .required-input-wrap .custom-placeholder {
-  left: 18px;
-  font-size: 15px;
-}
-
 .question-submit {
   grid-column: 1 / -1;
   width: 100%;
-  min-height: 54px;
+  min-height: 56px;
   margin-top: 2px;
   border-radius: 10px;
   font-size: 16px;
@@ -3589,18 +3598,20 @@ textarea:focus-visible {
 
 /* Правая карточка специалиста */
 .question-expert-card {
+  width: 248px;
+  margin-top: 36px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  border-radius: 18px;
-  padding: 24px 22px;
+  border-radius: 20px;
+  padding: 24px;
   background: #f2f6fb;
 }
 
 .question-expert-avatar {
-  width: 112px;
-  height: 112px;
-  margin-bottom: 18px;
+  width: 130px;
+  height: 130px;
+  margin-bottom: 13px;
   border-radius: 50%;
   background: #ffffff;
   object-fit: cover;
@@ -3608,41 +3619,41 @@ textarea:focus-visible {
 }
 
 .question-expert-info {
-  margin-bottom: 16px;
+  margin-bottom: 12px;
 }
 
 .question-expert-info strong {
   display: block;
   margin-bottom: 3px;
   color: var(--text);
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 400;
-  line-height: 1.25;
+  line-height: 1.2;
 }
 
 .question-expert-info span {
   display: block;
   color: var(--blue);
-  font-size: 13.5px;
-  line-height: 1.3;
+  font-size: 16px;
+  line-height: 1.35;
 }
 
 .question-expert-phone {
-  margin-bottom: 16px;
+  margin-bottom: 12px;
 }
 
 .question-expert-phone small {
   display: block;
-  margin-bottom: 4px;
+  margin-bottom: 0;
   color: #8290a0;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .question-expert-phone a {
-  color: var(--text);
-  font-size: 18px;
+  color: #171717;
+  font-size: 20px;
   font-weight: 400;
-  line-height: 1.2;
+  line-height: 1.3;
   white-space: nowrap;
   transition: color 180ms ease;
 }
@@ -3654,7 +3665,7 @@ textarea:focus-visible {
 .question-expert-socials {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 4px;
   margin-top: auto;
 }
 
@@ -3688,14 +3699,14 @@ button.review-more {
 
 /* === Модальные окна отзывов и благодарственного письма === */
 .review-dialog {
-  width: min(820px, 100%);
-  border-radius: 24px;
-  padding: 58px 46px 46px;
+  width: min(980px, 100%);
+  border-radius: 32px;
+  padding: 86px 40px 60px;
 }
 
 .review-letter-dialog {
-  width: min(640px, 100%);
-  padding: 58px 42px 42px;
+  width: min(669px, 100%);
+  padding: 74px 40px 36px;
 }
 
 .review-dialog .modal-close {
@@ -3710,45 +3721,45 @@ button.review-more {
 }
 
 .review-modal-header {
-  margin-bottom: 28px;
+  margin-bottom: 60px;
 }
 
 .review-modal-header .review-meta {
-  margin-bottom: 14px;
+  margin-bottom: 16px;
 }
 
 .review-dialog h2.review-modal-company {
   margin: 0 0 6px;
   color: var(--text);
-  font-size: 20px;
+  font-size: 18px;
   font-weight: 400;
-  line-height: 1.25;
+  line-height: 1.4;
 }
 
 .review-modal-position {
   display: block;
   color: #8290a0;
-  font-size: 14px;
-  line-height: 1.35;
+  font-size: 16px;
+  line-height: 1.2;
 }
 
 .review-modal-body {
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 26px;
 }
 
 .review-modal-body p {
   margin: 0;
   color: var(--muted);
-  font-size: 15.5px;
-  line-height: 1.58;
+  font-size: 17px;
+  line-height: 1.55;
 }
 
 .review-letter-image {
   overflow: hidden;
-  border: 1px solid #eef2f7;
-  border-radius: 12px;
+  border: 0;
+  border-radius: 0;
   background: var(--white);
 }
 
@@ -3767,8 +3778,85 @@ button.review-more {
   /* FAQ — отдельная светлая панель с округлёнными краями. */
   .faq-section {
     width: min(1420px, calc(100% - 32px));
-    margin: 0 auto 36px;
-    border-radius: 40px;
+    margin: 0 auto;
+    padding-block: 120px;
+    border-radius: 80px;
+  }
+
+  .faq-grid {
+    grid-template-columns: minmax(0, 410px) minmax(0, 760px);
+    gap: 120px;
+  }
+
+  .faq-left h2 {
+    margin-bottom: 40px;
+    font-size: 46px;
+    line-height: 1.1;
+    letter-spacing: 0;
+  }
+
+  .faq-intro-card {
+    border-radius: 30px;
+  }
+
+  .faq-intro-card h3 {
+    margin-bottom: 13px;
+    font-size: 22px;
+    line-height: 1.3;
+  }
+
+  .faq-contact img {
+    width: 20px;
+    height: 20px;
+    margin-left: 2px;
+  }
+
+  .faq-intro-card > p:not(.faq-consult-caption) {
+    max-width: 330px;
+    margin: 0;
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  .faq-intro-card .button {
+    min-width: 165px;
+    min-height: 56px;
+    margin-top: 24px;
+    padding: 16px 26px;
+    font-size: 16px;
+  }
+
+  .faq-consult-caption {
+    margin: 24px 0 4px;
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  .faq-contact {
+    font-size: 22px;
+    line-height: 1.3;
+  }
+
+  .faq-contact img {
+    width: 20px;
+    height: 20px;
+  }
+
+  .accordion {
+    padding-top: 0;
+  }
+
+  .accordion-item {
+    border-color: #dde3ef;
+  }
+
+  .accordion-item > button {
+    height: 92px;
+    gap: 24px;
+    padding: 32px 0;
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 1.3;
   }
 
   /* Карточки статей в макете имеют широкое горизонтальное изображение. */
@@ -3811,7 +3899,6 @@ button.review-more {
 
   .services-section,
   .reviews-section,
-  .articles-section,
   .process-section {
     background-color: var(--white);
   }
@@ -4458,7 +4545,8 @@ button.review-more {
 
 .application-form-wrap > p {
     margin-bottom: 22px;
-    font-size: 14.5px;
+    font-size: 17px;
+    line-height: 1.5;
   }
 
 .application-form {
@@ -4467,24 +4555,19 @@ button.review-more {
 
 .application-form input:not([type="checkbox"]) {
     height: 50px;
-    padding: 14px 16px;
-    font-size: 14.5px;
-  }
-
-.required-input-wrap .custom-placeholder {
-    left: 16px;
-    font-size: 14.5px;
+    padding: 15px 16px;
+    font-size: 16px;
   }
 
 .application-form textarea {
     min-height: 88px;
-    padding: 14px 16px;
-    font-size: 14.5px;
+    padding: 15px 16px;
+    font-size: 16px;
   }
 
 .application-form .button {
     min-height: 50px;
-    font-size: 15px;
+    font-size: 16px;
   }
 
 .service-detail-dialog {
@@ -4528,7 +4611,7 @@ button.review-more {
 .service-detail-cta {
     width: 100%;
     min-height: 50px;
-    font-size: 15px;
+    font-size: 16px;
   }
 
 .question-dialog {
@@ -4571,11 +4654,6 @@ button.review-more {
     font-size: 14.5px;
   }
 
-.question-form .required-input-wrap .custom-placeholder {
-    left: 16px;
-    font-size: 14.5px;
-  }
-
 .question-submit {
     min-height: 50px;
     font-size: 15px;
@@ -4584,6 +4662,7 @@ button.review-more {
   /* Перестраиваем карточку Ивана Алексеевича по сетке мобильного скриншота */
   .question-expert-card {
     display: grid;
+    width: auto;
     grid-template-columns: 64px minmax(0, 1fr) auto;
     grid-template-rows: auto auto;
     align-items: center;
@@ -4627,23 +4706,22 @@ button.review-more {
     margin-top: 0;
   }
 
-.review-dialog,
-  .review-letter-dialog {
-    width: calc(100% - 16px);
-    border-radius: 20px;
-    padding: 52px 18px 24px;
+  .review-dialog {
+    width: min(980px, 100%);
+    border-radius: 32px;
+    padding: 86px 40px 60px;
   }
 
 .review-dialog .modal-close {
-    top: 14px;
-    right: 14px;
-    width: 34px;
-    height: 34px;
-    font-size: 20px;
+    top: 20px;
+    right: 20px;
+    width: 38px;
+    height: 38px;
+    font-size: 22px;
   }
 
 .review-modal-header {
-    margin-bottom: 20px;
+    margin-bottom: 60px;
   }
 
 .review-modal-header .review-meta {
@@ -4653,15 +4731,16 @@ button.review-more {
 
 .review-dialog h2.review-modal-company {
     font-size: 18px;
+    line-height: 1.4;
   }
 
 .review-modal-body {
-    gap: 16px;
+    gap: 26px;
   }
 
 .review-modal-body p {
-    font-size: 14.5px;
-    line-height: 1.52;
+    font-size: 17px;
+    line-height: 1.545;
   }
 
 
@@ -4920,9 +4999,10 @@ button.review-more {
   }
 
 .review-more img.review-doc-icon {
-    width: 17px;
-    height: 17px;
-    flex: 0 0 17px;
+    width: 28px;
+    height: 28px;
+    flex: 0 0 28px;
+    margin-right: 7px;
   }
 
 .review-platforms {
@@ -6182,6 +6262,196 @@ button.review-more {
 
 /* На узких экранах закрепляем фоны независимо от старых локальных правил. */
 
+/* Footer по макету Section в Frame 1171275130. */
+.site-footer {
+  background: #072849;
+  color: rgb(255 255 255 / 70%);
+  padding: 180px 0 60px;
+}
+
+.footer-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 30px;
+}
+
+.footer-grid h4 {
+  margin: 0 0 16px;
+  font-size: 22px;
+  line-height: 1.3;
+}
+
+.footer-grid > div > a {
+  margin-bottom: 13px;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.footer-grid > div > a.footer-more-link {
+  margin-top: 16px;
+  color: rgb(255 255 255 / 70%);
+}
+
+.footer-contacts {
+  width: 300px;
+}
+
+.footer-logo {
+  display: none;
+}
+
+.footer-phone-note {
+  margin: 0 0 4px;
+  font-size: 15px;
+  line-height: 21px;
+}
+
+.footer-phone {
+  margin: 0 !important;
+  font-size: 28px !important;
+  line-height: 30.8px !important;
+}
+
+.footer-cta-btn {
+  box-sizing: border-box;
+  width: 142px;
+  min-width: 142px;
+  height: 58px;
+  min-height: 58px;
+  margin: 16px 0 24px;
+  border: 1px solid #3276dd;
+  border-radius: 6px;
+  padding: 0 16px;
+  background: transparent;
+  color: #1961cc;
+  font-size: 18px;
+  line-height: 25.2px;
+}
+
+.footer-cta-btn:hover {
+  border-color: #1961cc;
+  background: rgb(25 97 204 / 8%);
+}
+
+.footer-mail {
+  gap: 12px;
+  margin: 0 0 24px !important;
+  font-size: 17px !important;
+  line-height: 25.5px;
+}
+
+.footer-mail img {
+  width: 24px;
+  height: 24px;
+  filter: brightness(0) invert(1);
+}
+
+.footer-address {
+  margin: 0 0 8px;
+  color: rgb(255 255 255 / 70%);
+  font-size: 17px;
+  line-height: 25.5px;
+}
+
+.footer-map-link {
+  margin: 0 0 22px !important;
+  color: #1961cc !important;
+  font-size: 15px !important;
+  line-height: 19px;
+}
+
+.footer-bottom {
+  margin-top: 88px;
+  padding: 0;
+  border: 0;
+  font-size: 15px;
+  line-height: 25.5px;
+}
+
+.footer-bottom p {
+  color: #fff;
+  font-size: 17px;
+  line-height: 25.5px;
+}
+
+.site-footer .socials {
+  gap: 10px;
+}
+
+.site-footer .socials a {
+  width: 40px;
+  height: 40px;
+  flex-basis: 40px;
+}
+
+.site-footer .socials img {
+  width: 40px;
+  height: 40px;
+}
+
+@media (max-width: 1160px) and (min-width: 901px) {
+  .site-footer {
+    padding-top: 136px;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px 28px;
+  }
+}
+
+@media (max-width: 900px) {
+  .site-footer {
+    padding-block: 80px 40px;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px 28px;
+  }
+
+  .footer-contacts {
+    width: auto;
+  }
+
+  .footer-bottom {
+    margin-top: 40px;
+  }
+}
+
+@media (max-width: 640px) {
+  .site-footer {
+    padding-block: 80px 36px;
+  }
+
+  .footer-grid {
+    display: block;
+  }
+
+  .footer-grid > div:not(.footer-contacts) {
+    display: none;
+  }
+
+  .footer-bottom {
+    margin-top: 32px;
+  }
+
+  .footer-legal {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .footer-legal span {
+    display: none;
+  }
+}
+
+@media (max-width: 420px) {
+  .site-footer {
+    padding-block: 36px;
+  }
+}
+
 
 /* Мега-меню «Услуги»: размеры текста и выравнивание верхних строк. */
 
@@ -6813,13 +7083,20 @@ body.header-fixed {
 /* Нижняя CTA-форма: единая белая карточка и серая панель консультации на десктопе. */
 @media (min-width: 901px) {
 
+  .bottom-cta {
+    border-radius: 80px;
+    padding: 100px 0;
+    background: #1961cc;
+  }
+
   .bottom-cta-box {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 454px;
+    width: min(1290px, calc(100% - 48px));
+    grid-template-columns: minmax(0, 636px) 454px;
     align-items: stretch;
     gap: 80px;
-    border-radius: 18px;
-    padding: 34px 38px;
+    border-radius: 60px;
+    padding: 60px;
     background: var(--white);
   }
 
@@ -6830,53 +7107,97 @@ body.header-fixed {
   }
 
 .consult-card {
-    border-radius: 14px;
-    padding: 28px 26px;
-    background: #f2f6fb;
+    border-radius: 30px;
+    padding: 40px;
+    background: #f0f4f9;
   }
 
 .bottom-cta h2 {
-    margin-bottom: 24px;
-    color: #111;
-    font-size: 34px;
+    max-width: 636px;
+    margin-bottom: 32px;
+    color: #171717;
+    font-size: 46px;
     font-weight: 400;
-    line-height: 1.12;
-    letter-spacing: -0.02em;
+    line-height: 1.1;
+    letter-spacing: 0;
   }
 
 .bottom-cta h2 span {
     color: #1961cc;
   }
 
+.bottom-form {
+    gap: 16px;
+  }
+
+.bottom-form input:not([type="checkbox"]) {
+    height: 64px;
+    border-radius: 6px;
+    padding: 20px 12px;
+    background: #f0f4f9;
+    font-size: 17px;
+  }
+
+.bottom-form button.full {
+    min-height: 65px;
+    border-radius: 12px;
+  }
+
 .consult-card h3 {
-    margin-bottom: 18px;
-    font-size: 19px;
+    margin-bottom: 22px;
+    font-size: 22px;
+    line-height: 1.3;
   }
 
 .consult-card ul {
-    gap: 14px;
-    margin-bottom: 24px;
+    gap: 16px;
+    margin-bottom: 33px;
+    color: #3c4e67;
     font-size: 17px;
-    line-height: 1.45;
+    line-height: 1.5;
+  }
+
+.consult-expert {
+    gap: 12px;
+    padding-top: 0;
+  }
+
+.consult-expert img {
+    width: 94px;
+    height: 94px;
+    flex-basis: 94px;
+  }
+
+.consult-expert strong {
+    margin-bottom: 4px;
+    font-size: 18px;
+    line-height: 1.4;
+  }
+
+.consult-expert span {
+    color: #1961cc;
+    font-size: 15px;
+    line-height: 1.4;
   }
 
   /* Согласие слева, кнопка справа — на одной линии под полями. */
   .bottom-form button.full {
     grid-column: 2;
     grid-row: 3;
-    width: 100%;
-    min-height: 52px;
+    width: 262px;
+    min-height: 65px;
     margin-top: 0;
-    font-size: 16px;
+    justify-self: end;
+    padding-inline: 20px;
+    font-size: 17px;
   }
 
 .bottom-form .consent.full {
     grid-column: 1;
     grid-row: 3;
-    align-self: center;
     margin: 0;
     font-size: 12px !important;
-    line-height: 1.35;
+    line-height: 1.45;
   }
 }
 
@@ -7038,7 +7359,7 @@ body.header-fixed {
 
   #mega-services .mega-close {
     top: 40px;
-    right: 40px;
+    right: 0px;
     width: 32px;
     height: 32px;
     background: #fff;
@@ -7357,7 +7678,7 @@ body.header-fixed {
   /* Partner laboratories from the nested desktop frame 1171275035. */
   .about-section .partner-labs-inner {
     gap: 42px;
-    margin-top: 112px;
+    margin-top: 113px;
     padding-top: 0;
   }
 
@@ -7649,6 +7970,177 @@ body.header-fixed {
 
   .experts-section .expert-more:hover {
     color: #1961cc;
+  }
+}
+
+
+/* Материалы и новости — геометрия десктопного макета 1920 px. */
+@media (min-width: 1161px) {
+  .articles-section {
+    width: 100%;
+    max-width: 1920px;
+    margin: 0 auto 42px;
+    border-radius: 80px;
+    padding: 122px 0 158px;
+  }
+
+  .articles-section > .container {
+    width: min(1290px, calc(100% - 48px));
+  }
+
+  .articles-section .section-heading {
+    margin: 0 0 40px;
+    text-align: left;
+  }
+
+  .articles-section .section-heading h2 {
+    margin-bottom: 20px;
+    font-size: 46px;
+    line-height: 1.1;
+    text-align: left;
+  }
+
+  .articles-section .section-heading > p {
+    max-width: 710px;
+    font-size: 20px;
+    line-height: 1.4;
+    text-align: left;
+  }
+
+  .articles-layout {
+    grid-template-columns: minmax(0, 960px) minmax(0, 299px);
+    gap: 31px;
+  }
+
+  .articles-main {
+    width: 100%;
+    gap: 39px;
+  }
+
+  .article-grid {
+    width: min(900px, 100%);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px;
+  }
+
+  .article-card {
+    border-bottom: 1px solid #dde3ef;
+    padding-bottom: 24px;
+  }
+
+  .article-card > img {
+    aspect-ratio: 430 / 270;
+    border-radius: 24px;
+  }
+
+  .article-card h3 {
+    margin-bottom: 16px;
+    color: #171717;
+    font-size: 22px;
+    line-height: 1.3;
+  }
+
+  .article-meta {
+    margin-top: 0;
+    color: #3c4e67;
+    font-size: 14px;
+    line-height: 1.2;
+  }
+
+  .news-list {
+    justify-content: flex-start;
+    gap: 0;
+  }
+
+  .news-list h3 {
+    margin: 0 0 24px;
+    font-size: 22px;
+    line-height: 1.3;
+  }
+
+  .news-items {
+    margin-bottom: 38px;
+  }
+
+  .news-items a strong {
+    font-size: 18px;
+    line-height: 1.4;
+  }
+
+  .news-date {
+    color: #3c4e67;
+    font-size: 14px;
+  }
+
+  .articles-all-button {
+    width: 170px;
+  }
+
+  .news-all-button {
+    width: 182px;
+  }
+
+  .articles-all-button,
+  .news-all-button {
+    height: 56px;
+    border-color: #1961cc;
+    border-radius: 6px;
+    padding: 14px 18px;
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+  .news-list {
+    border-radius: 32px;
+  }
+}
+
+/* Consistent popup link and form field styling. */
+.modal-dialog a,
+.modal-dialog a:hover {
+  color: #144ca2;
+}
+
+.modal-dialog .question-expert-phone a {
+  color: #171717;
+}
+
+.modal-dialog input:not([type="checkbox"]),
+.modal-dialog textarea {
+  padding: 15px 12px;
+}
+
+.modal-dialog :is(input, textarea, select, button) {
+  border-radius: 6px !important;
+}
+
+@media (min-width: 901px) {
+  .modal-dialog .button,
+  .modal-dialog button:not(.modal-close) {
+    height: 52px !important;
+    min-height: 52px !important;
+  }
+}
+
+.modal-dialog .modal-close {
+  top: 20px;
+  right: 20px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50% !important;
+  background: #f2f6fb;
+  color: #5e7495;
+  font-size: 22px;
+  line-height: 1;
+}
+
+@media (max-width: 900px) {
+  .modal-dialog .modal-close {
+    top: 14px;
+    right: 14px;
+    width: 34px;
+    height: 34px;
+    font-size: 20px;
   }
 }
 
