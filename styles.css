@@ -863,7 +863,7 @@ p a:not([class]):hover {
 .consultation-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 54px;
+  gap: 56px;
 }
 
 .consultation-copy {
