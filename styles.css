@@ -65,6 +65,7 @@ a {
 
 a {
   color: inherit;
+  cursor: pointer;
   text-decoration: none;
 }
 
@@ -123,7 +124,7 @@ textarea:focus-visible {
 }
 
 .button:hover {
-  transform: translateY(-2px);
+  transform: none;
 }
 
 .button-primary {
@@ -133,9 +134,9 @@ textarea:focus-visible {
 }
 
 .button-primary:hover {
-  border-color: var(--blue-hover);
-  background: var(--blue-hover);
-  box-shadow: 0 10px 24px rgb(20 76 162 / 20%);
+  border-color: #144ca2;
+  background: #144ca2;
+  box-shadow: none;
 }
 
 .button-outline {
@@ -150,6 +151,10 @@ textarea:focus-visible {
   color: var(--white);
 }
 
+.button-outline:hover .button-icon {
+  content: url("assets/icons/arrow-up-right-white.svg");
+}
+
 .button-large {
   min-height: 61px;
   padding: 17px 26px;
@@ -157,12 +162,13 @@ textarea:focus-visible {
 }
 
 .button-dark {
-  background: var(--navy);
+  background: var(--navy-deep);
   color: var(--white);
 }
 
 .button-dark:hover {
-  background: #041f3b;
+  border-color: var(--white);
+  background: var(--navy-deep);
 }
 
 .button-light {
@@ -171,7 +177,7 @@ textarea:focus-visible {
 }
 
 .button-light:hover {
-  box-shadow: var(--shadow);
+  box-shadow: none;
 }
 
 .button-icon {
@@ -187,10 +193,22 @@ textarea:focus-visible {
   color: var(--blue);
   cursor: pointer;
   font-weight: 400;
+  text-decoration: none;
 }
 
 .text-link:hover {
-  color: var(--blue-hover);
+  color: var(--blue);
+  text-decoration: underline;
+}
+
+p a:not([class]) {
+  color: var(--blue);
+  transition: color 180ms ease, text-decoration-color 180ms ease;
+}
+
+p a:not([class]):hover {
+  color: var(--blue);
+  text-decoration: underline;
 }
 
 /* 5. Шапка, меню и навигация */
@@ -339,10 +357,6 @@ textarea:focus-visible {
   font-size: 15px;
   white-space: nowrap;
   transition: color 180ms ease;
-}
-
-.header-email:hover {
-  color: var(--blue);
 }
 
 .header-email img {
@@ -514,8 +528,9 @@ textarea:focus-visible {
   color: var(--white);
 }
 
+.services-button:hover .menu-icon,
 .nav-mega-trigger.active .services-button .menu-icon {
-  filter: brightness(0) invert(1);
+  content: url("assets/icons/menu-blue-small-hover.svg");
 }
 
 .nav-dropdown {
@@ -583,6 +598,10 @@ textarea:focus-visible {
   font-size: 20px;
   line-height: 1;
   cursor: pointer;
+}
+
+.mega-close:hover img {
+  content: url("assets/icons/close-hover.svg");
 }
 
 .mega-services-grid {
@@ -823,10 +842,12 @@ textarea:focus-visible {
 
 .industry-card:hover {
   color: var(--blue);
-  transform: translateY(-4px);
+  transform: none;
 }
 
 .industry-card span {
+  position: relative;
+  z-index: 3;
   max-width: 100%;
 }
 
@@ -911,19 +932,43 @@ textarea:focus-visible {
   color: #dde3ef !important;
   font-size: 12px !important;
   line-height: 1.4;
+  cursor: pointer;
 }
 
 .consent input {
+  appearance: none;
   width: 18px;
   height: 18px;
   flex: 0 0 18px;
   margin: 0;
-  accent-color: var(--navy);
+  border: 1px solid #dde3ef;
+  border-radius: 3px;
+  padding: 0;
+  background: #fff;
+  cursor: pointer;
+  transition: border-color 180ms ease, background-color 180ms ease;
+}
+
+.consent input:hover,
+.consent input:checked {
+  border-color: #1961cc;
+}
+
+.consent input:checked {
+  background: #fff url("assets/icons/checkmark-blue.svg") center / 8px 8px no-repeat;
 }
 
 .consent a {
   text-decoration: underline;
   text-underline-offset: 2px;
+}
+
+.consultation-band .consent a {
+  transition: color 180ms ease;
+}
+
+.consultation-band .consent a:hover {
+  color: rgb(255 255 255 / 72%);
 }
 
 /* 11. О компании и партнёрские лаборатории */
@@ -935,18 +980,9 @@ textarea:focus-visible {
   object-fit: cover;
 }
 
-.about-media:hover .about-play {
-  background: var(--blue-hover);
-  transform: translate(-50%, -50%) scale(1.06);
-}
-
 .about-section .stats div:last-child {
   border-bottom: 0;
   padding-bottom: 0;
-}
-
-.about-section .partner-lab-card > a:hover {
-  color: #fff;
 }
 
 /* 12. Этапы работы */
@@ -962,10 +998,6 @@ textarea:focus-visible {
   color: var(--muted);
   font-size: 16px;
   line-height: 1.45;
-}
-
-.process-contact > a:hover {
-  color: var(--blue);
 }
 
 /* 13. Эксперты и слайдер */
@@ -998,13 +1030,24 @@ textarea:focus-visible {
 
 .slider-buttons button:hover:not(.slick-disabled) {
   border-color: var(--blue);
-  background: var(--white);
+  background: var(--blue);
+  color: var(--white);
+}
+
+.slider-buttons button:active:not(.slick-disabled) {
+  border-color: #144ca2;
+  background: #144ca2;
 }
 
 .slider-buttons button img {
   width: 18px;
   height: 18px;
   object-fit: contain;
+}
+
+.slider-buttons button:hover:not(.slick-disabled) img,
+.slider-buttons button:active:not(.slick-disabled) img {
+  filter: brightness(0) invert(1);
 }
 
 .slider-buttons button.slick-disabled {
@@ -1183,7 +1226,7 @@ textarea:focus-visible {
 }
 
 .expert-more:hover {
-  color: var(--blue-hover);
+  color: #144ca2;
 }
 
 .expert-more img {
@@ -1327,19 +1370,22 @@ textarea:focus-visible {
   height: 52px;
   justify-content: space-between;
   border-radius: 6px;
+  border-bottom: 1px solid #d1dff1;
   padding: 12px 24px;
   background: var(--white);
   color: #3C4E67;
   font-size: 15px;
   font-weight: 400;
   line-height: 16.8px;
-  transition: color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+  transition: color 180ms ease, background-color 180ms ease;
 }
 
 .review-more:hover {
   color: var(--blue);
-  box-shadow: 0 6px 18px rgb(7 40 73 / 8%);
-  transform: translateY(-1px);
+}
+
+.review-more:hover img:not(.review-doc-icon) {
+  content: url("assets/icons/arrow-up-right-blue-small.svg");
 }
 
 .review-more img {
@@ -1433,6 +1479,7 @@ textarea:focus-visible {
 
 button.review-more {
   border: 0;
+  border-bottom: 1px solid #d1dff1;
   font-family: inherit;
   cursor: pointer;
 }
@@ -1478,10 +1525,6 @@ button.review-more {
 
 /* 16. Статьи и новости */
 
-.article-card:hover > img {
-  transform: scale(1.02);
-}
-
 .tag {
   display: inline-block;
   margin-bottom: 10px;
@@ -1492,10 +1535,20 @@ button.review-more {
   font-size: 16px;
   font-weight: 400;
   line-height: 1.3;
+  transition: color 180ms ease;
 }
 
-.article-card:hover h3 {
+.tag:hover {
+  color: #144ca2;
+}
+
+.article-card:hover .article-title-link {
   color: var(--blue);
+}
+
+.article-title-link {
+  color: inherit;
+  transition: color 180ms ease;
 }
 
 .article-meta span {
@@ -1613,10 +1666,6 @@ button.review-more {
   color: var(--white);
 }
 
-.footer-map-link:hover {
-  color: var(--white) !important;
-}
-
 .socials {
   display: flex;
   flex-wrap: wrap;
@@ -1646,11 +1695,6 @@ button.review-more {
   object-fit: contain;
 }
 
-.socials a:hover {
-  opacity: 0.9;
-  transform: translateY(-2px);
-}
-
 .socials a.social-dzen {
   background: #fff;
   color: #082b4d;
@@ -1662,11 +1706,13 @@ button.review-more {
   align-items: center;
   gap: 4px;
   color: #1961cc;
-  transition: color 180ms ease;
+  text-decoration: none;
+  transition: color 180ms ease, text-decoration-color 180ms ease;
 }
 
 .footer-legal a:hover {
-  color: var(--white);
+  color: #1961cc;
+  text-decoration: underline;
 }
 
 .footer-legal span {
@@ -1679,6 +1725,7 @@ button.review-more {
   height: 12px;
   flex: 0 0 12px;
   object-fit: contain;
+  content: url("assets/icons/arrow-up-right-blue-small.svg");
 }
 
 /* 19. Модальные окна и попапы */
@@ -1754,6 +1801,10 @@ button.review-more {
   font-size: 26px;
 }
 
+.modal-close:hover img {
+  content: url("assets/icons/close-hover.svg");
+}
+
 .search-form {
   display: flex;
   gap: 10px;
@@ -1790,10 +1841,6 @@ button.review-more {
   padding: 16px;
   background: var(--light-blue);
   color: var(--blue);
-}
-
-.modal-services a:hover {
-  background: #e6f0ff;
 }
 
 .application-form {
@@ -1885,6 +1932,31 @@ button.review-more {
   color: var(--text);
   font-size: 16px;
   transition: border-color 180ms ease, background-color 180ms ease;
+}
+
+.modal-dialog .application-form input:not([type="checkbox"]):not([type="radio"]),
+.modal-dialog .application-form textarea,
+.modal-dialog .question-form input:not([type="checkbox"]):not([type="radio"]) {
+  border: 1px solid #fff;
+  border-radius: 6px;
+  background: #f0f4f9;
+  color: #072849;
+}
+
+.modal-dialog .application-form input:not([type="checkbox"]):not([type="radio"]),
+.modal-dialog .question-form input:not([type="checkbox"]):not([type="radio"]) {
+  height: 56px;
+}
+
+.modal-dialog .application-form textarea {
+  min-height: 80px;
+  height: 80px;
+}
+
+.modal-dialog .application-form input::placeholder,
+.modal-dialog .application-form textarea::placeholder,
+.modal-dialog .question-form input::placeholder {
+  color: #404f6e;
 }
 
 .application-form input:not([type="checkbox"]) {
@@ -1982,20 +2054,8 @@ button.review-more {
   transition: color 180ms ease;
 }
 
-.service-sublist a:hover {
+.service-detail-dialog .service-sublist a {
   color: #171717;
-}
-
-.service-detail-dialog .service-sublist a,
-.service-detail-dialog .service-sublist a:hover {
-  color: #171717;
-}
-
-.service-sublist .sublist-doc-icon {
-  width: 26px;
-  height: 26px;
-  flex: 0 0 26px;
-  object-fit: contain;
 }
 
 .service-sublist a span {
@@ -2008,10 +2068,6 @@ button.review-more {
   flex: 0 0 16px;
   object-fit: contain;
   transition: transform 180ms ease;
-}
-
-.service-sublist a:hover .sublist-arrow-icon {
-  transform: translateX(3px);
 }
 
 .service-detail-cta {
@@ -2028,11 +2084,6 @@ button.review-more {
   height: 18px;
   flex: 0 0 18px;
   object-fit: contain;
-}
-
-.service-detail-dialog .service-detail-cta,
-.service-detail-dialog .service-detail-cta:hover {
-  color: #fff;
 }
 
 .question-dialog {
@@ -2202,10 +2253,6 @@ button.review-more {
   transition: color 180ms ease;
 }
 
-.question-expert-phone a:hover {
-  color: var(--blue);
-}
-
 .question-expert-socials {
   display: flex;
   align-items: center;
@@ -2221,11 +2268,6 @@ button.review-more {
   border-radius: 9px;
   overflow: hidden;
   transition: transform 180ms ease, opacity 180ms ease;
-}
-
-.question-expert-socials a:hover {
-  opacity: 0.9;
-  transform: translateY(-2px);
 }
 
 .question-expert-socials img {
@@ -2395,18 +2437,18 @@ button.review-more {
 
 .mobile-menu-button .menu-btn-burger {
   display: inline-flex;
-  width: 17px;
-  height: 11px;
-  flex: 0 0 17px;
+  flex: 0 0 19px;
   align-items: center;
   justify-content: center;
   background: transparent;
+  width: 18px;
+  height: 18px;
 }
 
 .mobile-menu-button .menu-btn-burger img {
   display: block;
-  width: 17px;
-  height: 11px;
+  width: 18px;
+  height: 18px;
   object-fit: contain;
 }
 
@@ -2440,8 +2482,7 @@ body.header-fixed {
   padding-top: 0;
 }
 
-.header-email,
-.header-email:hover {
+.header-email {
   color: var(--muted);
 }
 
@@ -3171,12 +3212,13 @@ body.drawer-open {
 }
 
 .industry-card {
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
   font-weight: 400;
   text-align: center;
-  transition: color 180ms ease, transform 200ms ease;
+  transition: color 180ms ease;
   gap: 16px;
   color: var(--text);
   font-size: 18px;
@@ -3189,6 +3231,40 @@ body.drawer-open {
   object-fit: cover;
   aspect-ratio: 1;
   border-radius: 24px;
+}
+
+.industry-card::before,
+.industry-card::after {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+  content: "";
+  transition: opacity 180ms ease;
+}
+
+.industry-card::before {
+  z-index: 1;
+  top: 0;
+  right: 0;
+  left: 0;
+  aspect-ratio: 1;
+  border-radius: 24px;
+  background: rgb(25 97 204 / 24%);
+}
+
+.industry-card::after {
+  z-index: 2;
+  right: 10px;
+  bottom: 51px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #1961cc url("assets/icons/arrow-up-right-white.svg") center / 12px 12px no-repeat;
+}
+
+.industry-card:hover::before,
+.industry-card:hover::after {
+  opacity: 1;
 }
 
 /* О компании и партнёрские лаборатории */
@@ -3440,6 +3516,12 @@ body.drawer-open {
   color: #1961cc;
   font-weight: 400;
   line-height: 19px;
+  text-decoration: none;
+  transition: text-decoration-color 180ms ease;
+}
+
+.about-section .partner-lab-card > a:hover {
+  text-decoration: underline;
 }
 
 /* Этапы работы */
@@ -3494,7 +3576,7 @@ body.drawer-open {
   padding-bottom: 6px;
   display: grid;
   grid-template-columns: max-content max-content;
-  align-items: start;
+  align-items: center;
   column-gap: 32px;
   row-gap: 12px;
   padding: 0 0 32px;
@@ -3606,12 +3688,6 @@ body.drawer-open {
   min-height: 173px;
   border-radius: 24px;
   padding: 40px;
-  background: #f0f4f9;
-}
-
-.process-step-card:hover {
-  box-shadow: 0 9px 22px rgb(24 55 89 / 10%);
-  transform: translateY(-2px);
   background: #f0f4f9;
 }
 
@@ -3734,7 +3810,16 @@ body.drawer-open {
     background: #1961cc;
   }
 
+.experts-section .slider-buttons button:active:not(.slick-disabled) {
+    border-color: #144ca2;
+    background: #144ca2;
+  }
+
 .experts-section .slider-buttons button:hover:not(.slick-disabled) img {
+    filter: brightness(0) invert(1);
+  }
+
+.experts-section .slider-buttons button:active:not(.slick-disabled) img {
     filter: brightness(0) invert(1);
   }
 
@@ -3784,8 +3869,6 @@ body.drawer-open {
   }
 
 .experts-section .expert-card:hover {
-    border: 0;
-    box-shadow: none;
     transform: none;
   }
 
@@ -3892,10 +3975,6 @@ body.drawer-open {
     line-height: 21px;
   }
 
-.experts-section .expert-more:hover {
-    color: #1961cc;
-  }
-
 .reviews-bottom-action {
   display: none;
 }
@@ -3992,8 +4071,8 @@ body.drawer-open {
   object-fit: contain;
   transform: rotate(-90deg);
   margin-left: 2px;
-  width: 24px;
-  height: 24px;
+  width: 20px;
+  height: 20px;
 }
 
 .accordion {
@@ -4293,6 +4372,85 @@ body.drawer-open {
   transition: border-color 180ms ease, background-color 180ms ease;
 }
 
+/* Состояния полей во всех контактных формах */
+.inline-form input:not([type="checkbox"]):not([type="radio"]),
+.bottom-form input:not([type="checkbox"]):not([type="radio"]),
+.application-form input:not([type="checkbox"]):not([type="radio"]),
+.application-form textarea,
+.question-form input:not([type="checkbox"]):not([type="radio"]),
+.question-form textarea {
+  border: 1px solid #dde3ef;
+  border-radius: 6px;
+  background: #fff;
+  color: #072849;
+  transition: border-color 180ms ease, background-color 180ms ease;
+}
+
+.inline-form input:not([type="checkbox"]):not([type="radio"]) {
+  border-color: #fff;
+}
+
+.inline-form input:not([type="checkbox"]):not([type="radio"]):hover,
+.bottom-form input:not([type="checkbox"]):not([type="radio"]):hover,
+.application-form input:not([type="checkbox"]):not([type="radio"]):hover,
+.application-form textarea:hover,
+.question-form input:not([type="checkbox"]):not([type="radio"]):hover,
+.question-form textarea:hover,
+.inline-form input:not([type="checkbox"]):not([type="radio"]):focus,
+.bottom-form input:not([type="checkbox"]):not([type="radio"]):focus,
+.application-form input:not([type="checkbox"]):not([type="radio"]):focus,
+.application-form textarea:focus,
+.question-form input:not([type="checkbox"]):not([type="radio"]):focus,
+.question-form textarea:focus {
+  border-color: #1961cc;
+  background: #f6faff;
+  outline: none;
+}
+
+.inline-form input:not([type="checkbox"]):not([type="radio"]):not(:placeholder-shown):not(:focus),
+.bottom-form input:not([type="checkbox"]):not([type="radio"]):not(:placeholder-shown):not(:focus),
+.application-form input:not([type="checkbox"]):not([type="radio"]):not(:placeholder-shown):not(:focus),
+.application-form textarea:not(:placeholder-shown):not(:focus),
+.question-form input:not([type="checkbox"]):not([type="radio"]):not(:placeholder-shown):not(:focus),
+.question-form textarea:not(:placeholder-shown):not(:focus) {
+  border-color: #1961cc;
+  background: #fff;
+}
+
+.inline-form input:not([type="checkbox"]):not([type="radio"]):not(:placeholder-shown):hover,
+.bottom-form input:not([type="checkbox"]):not([type="radio"]):not(:placeholder-shown):hover,
+.application-form input:not([type="checkbox"]):not([type="radio"]):not(:placeholder-shown):hover,
+.application-form textarea:not(:placeholder-shown):hover,
+.question-form input:not([type="checkbox"]):not([type="radio"]):not(:placeholder-shown):hover,
+.question-form textarea:not(:placeholder-shown):hover {
+  background: #f6faff;
+}
+
+.inline-form input:not([type="checkbox"]):not([type="radio"]):user-invalid,
+.bottom-form input:not([type="checkbox"]):not([type="radio"]):user-invalid,
+.application-form input:not([type="checkbox"]):not([type="radio"]):user-invalid,
+.application-form textarea:not(:placeholder-shown):user-invalid,
+.question-form input:not([type="checkbox"]):not([type="radio"]):user-invalid,
+.question-form textarea:not(:placeholder-shown):user-invalid {
+  border-color: #cc3030;
+  background: #fff6f6;
+}
+
+.inline-form input:not([type="checkbox"]):not([type="radio"]):hover:not(:user-invalid),
+.inline-form input:not([type="checkbox"]):not([type="radio"]):focus:not(:user-invalid) {
+  border-color: #fff;
+}
+
+.consultation-band .inline-form input:not([type="checkbox"]):not([type="radio"]):hover:not(:user-invalid),
+.consultation-band .inline-form input:not([type="checkbox"]):not([type="radio"]):focus:not(:user-invalid),
+.consultation-band .inline-form input:not([type="checkbox"]):not([type="radio"]):active:not(:user-invalid) {
+  background: #f6faff;
+}
+
+.consultation-band .inline-form input:not([type="checkbox"]):not([type="radio"]):not(:hover):not(:focus):not(:active):not(:user-invalid) {
+  background: #fff;
+}
+
 .bottom-form .product-field {
   grid-column: 1 / -1;
   grid-row: 2;
@@ -4452,11 +4610,6 @@ body.drawer-open {
   line-height: 21px;
 }
 
-.footer-cta-btn:hover {
-  border-color: #1961cc;
-  background: rgb(25 97 204 / 8%);
-}
-
 .footer-mail {
   display: inline-flex !important;
   align-items: center;
@@ -4538,9 +4691,12 @@ body.drawer-open {
 
 /* Модальные окна и попапы */
 
-.modal-dialog a,
+.modal-dialog a {
+  color: #fff;
+}
+
 .modal-dialog a:hover {
-  color: #144ca2;
+  color: #fff;
 }
 
 .modal-dialog .question-expert-phone a {
@@ -4556,6 +4712,13 @@ body.drawer-open {
   border-radius: 6px !important;
 }
 
+.modal-dialog .consent input[type="checkbox"] {
+  box-sizing: border-box;
+  width: 18px;
+  height: 18px;
+  border-radius: 3px !important;
+}
+
 .modal-dialog .modal-close {
   top: 20px;
   right: 20px;
@@ -4568,8 +4731,47 @@ body.drawer-open {
   line-height: 1;
 }
 
+.mega-close,
+#mega-services .mega-close,
+#mega-industries .mega-close,
+.modal-dialog .modal-close {
+  background: #f0f4f9;
+}
+
+.mega-close:hover,
+#mega-services .mega-close:hover,
+#mega-industries .mega-close:hover,
+.modal-dialog .modal-close:hover {
+  background: #f6faff;
+}
+
+.mega-close:hover img,
+.modal-dialog .modal-close:hover img {
+  content: url("assets/icons/close-hover.svg");
+}
+
 .modal-dialog .button,
 .modal-dialog button:not(.modal-close) {
   height: 52px !important;
   min-height: 52px !important;
+}
+
+a[href^="tel:"],
+a[href^="mailto:"] {
+  transition: color 180ms ease;
+}
+
+a[href^="tel:"]:hover,
+a[href^="mailto:"]:hover {
+  color: #1961cc !important;
+}
+
+a[href^="tel:"] img,
+a[href^="mailto:"] img {
+  transition: filter 180ms ease;
+}
+
+a[href^="tel:"]:hover img,
+a[href^="mailto:"]:hover img {
+  filter: none !important;
 }
