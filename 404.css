@@ -8,7 +8,10 @@
   background: var(--background);
 }
 .error-content {
-  width: min(1120px, 100%);
+  width: 100%;
+}
+.error-layout {
+  max-width: 1120px;
   margin-inline: auto;
   display: grid;
   grid-template-columns: minmax(0, 1.05fr) minmax(320px, .95fr);
@@ -71,7 +74,7 @@
 }
 @media (max-width: 760px) {
   .error-main { min-height: 0; padding: 42px 20px 58px; }
-  .error-content { grid-template-columns: 1fr; gap: 18px; text-align: center; }
+  .error-layout { grid-template-columns: 1fr; gap: 18px; text-align: center; }
   .error-illustration { min-height: 260px; }
   .error-illustration img { width: min(88%, 390px); }
   .error-code { font-size: clamp(130px, 38vw, 210px); }

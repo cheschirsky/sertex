@@ -479,9 +479,12 @@ $(function () {
     $button.contents().filter(function () { return this.nodeType === 3; }).first()
       .replaceWith(expanded ? "− скрыть категории " : "+ ещё 3 категории ");
 
+    const $slider = $card.closest(".expert-slider");
+    $slider.toggleClass("has-expanded-card", $slider.find(".expert-card.expanded").length > 0);
+
     // Recalculate slide heights so every visible card stretches with the expanded one.
     if ($.fn.slick && $(".expert-slider").hasClass("slick-initialized")) {
-      $(".expert-slider").slick("setPosition");
+      $slider.slick("setPosition");
     }
   });
 
@@ -497,6 +500,7 @@ $(function () {
       dots: false,
       responsive: [
         { breakpoint: 1300, settings: { slidesToShow: 3 } },
+        { breakpoint: 1201, settings: { slidesToShow: 3, variableWidth: true } },
         { breakpoint: 1024, settings: { slidesToShow: 2 } },
         { breakpoint: 640, settings: { slidesToShow: 1 } }
       ]
