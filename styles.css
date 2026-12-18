@@ -1450,6 +1450,7 @@ p a:not([class]):hover {
   width: 1px;
   background: #dce3eb;
   content: "";
+  height: 100%;
 }
 
 .review-platforms > div:nth-child(3) > img {
@@ -3768,8 +3769,6 @@ body.drawer-open {
 }
 
 .experts-section .section-heading > div:first-child {
-  width: 708px;
-  max-width: 708px;
 }
 
 .experts-section .section-heading h2 {
@@ -3787,7 +3786,6 @@ body.drawer-open {
   }
 
 .experts-section .experts-subtitle {
-    width: 708px;
     max-width: 708px;
     margin: 0;
     color: #3c4e67;
