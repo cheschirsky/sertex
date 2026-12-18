@@ -1145,7 +1145,7 @@
     box-sizing: border-box;
     height: auto;
     min-height: 92px;
-    padding: 32px 0 33px;
+    padding: 32px 0;
     gap: 24px;
     font-size: 22px;
     line-height: 28px;
@@ -1188,7 +1188,7 @@
   }
 
   .footer-address {
-    max-width: 190px;
+    max-width: 100%;
   }
 
   .site-footer .socials {
@@ -1440,7 +1440,7 @@
 }
 
   .articles-main {
-    gap: 20px;
+    gap: 40px;
   }
 
   .experts-section .expert-slider,
@@ -1486,8 +1486,9 @@
   }
 
   .bottom-cta h2 {
-    font-size: 30px;
-    line-height: 1.15;
+    font-size: 46px;
+    line-height: 1.1;
+    margin: 0 0 24px;
   }
 
   .header-location,
@@ -1647,20 +1648,30 @@
   }
 
   .articles-layout {
-    gap: 32px;
+    gap: 42px;
     grid-template-columns: 1fr;
   }
 
   .news-list {
     width: auto;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(1, 1fr);
     gap: 14px;
   }
 
   .news-list h3 {
     grid-column: 1 / -1;
+    margin: 0 0 9px;
   }
+
+    .news-items a {
+        padding: 14px 0 24px 0;
+        margin-bottom: 8px;
+    }
+
+  .news-items {
+        margin: 0 0 -6px;
+    }
 
   .section,
     .about-section {
@@ -1851,24 +1862,50 @@
   }
 
   .articles-section {
-    padding-bottom: 144px;
+    padding-bottom: 122px;
+    padding-top: 100px;
   }
 
   .bottom-cta {
     margin-block: -40px;
-    padding: 80px 0 40px;
+    padding: 80px 0 100px;
     margin-top: -64px;
     margin-bottom: -64px;
   }
 
   .footer-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 40px 28px;
+    gap: 21px 28px;
   }
 
   .footer-contacts {
     width: auto;
   }
+
+  .footer-phone-note {
+        font-size: 15px;
+    }
+    .footer-phone {
+        margin-bottom: 12px;
+        font-size: 28px !important;
+    }
+
+  .footer-cta-btn {
+        margin: 15px 0 25px;
+    }
+
+    .footer-mail {
+    margin-bottom: 24px !important;
+    }
+
+    .footer-map-link {
+        margin-bottom: 22px !important;
+    }
+
+    .site-footer .socials {
+        max-width: 100%;
+        flex-wrap: wrap;
+    }
 
   .topbar {
     min-height: 78px;
@@ -2021,9 +2058,9 @@
     grid-template-columns: minmax(0, 1fr);
     display: flex;
     flex-direction: column;
-    gap: 28px;
+    gap: 25px;
     border-radius: 40px;
-    padding: 40px 36px;
+    padding: 60px;
     background: var(--white);
   }
 
@@ -2035,19 +2072,23 @@
 
   .bottom-form {
     grid-template-columns: 1fr;
-    gap: 12px;
+    gap: 16px;
   }
 
-  .bottom-form input:not([type="checkbox"]) {
+  .bottom-form input:not([type="checkbox"]):not([type="radio"]) {
     order: 1;
+    height: 64px;
+    font-size: 16px;
+    border: 1px solid transparent;
+    background: #f0f4f9;
   }
 
   .bottom-form button.full {
     grid-column: 1 / -1;
     grid-row: auto;
-    order: 2;
-    min-height: 52px;
-    margin-top: 2px;
+    order: 4;
+    min-height: 60px;
+    margin-top: 14px;
     font-size: 16px;
   }
 
@@ -2055,13 +2096,16 @@
     grid-column: 1 / -1;
     grid-row: auto;
     order: 3;
-    margin: 4px 0 0;
-    line-height: 1.35;
+    margin: 0;
+    font-size: 12px !important;
+    line-height: 1.4;
+    max-width: 100%;
   }
 
   .consult-card {
-    padding: 4px 0 0;
+    padding: 0;
     background: transparent;
+    width: 100%;
   }
 
   .consult-card h3,
@@ -2112,15 +2156,19 @@
   }
 
   .site-footer {
-    padding: 80px 0 40px;
+    padding: 165px 0 60px;
     background-color: #082b4d;
-    padding-block: 80px 40px;
-    padding-top: 140px;
   }
 
   .footer-bottom {
-    margin-top: 50px;
+    margin-top: 42px;
+    gap: 15px;
   }
+
+.footer-legal {
+        gap: 12px;
+        justify-content: flex-start;
+    }
 }
 
 /* ===== до 767 px ===== */
@@ -3696,3 +3744,67 @@
   }
 }
 
+
+/* FAQ tablet layout follows the 768px reference frame. */
+@media (max-width: 959px) {
+  .faq-section {
+    padding: 102px 0;
+  }
+
+  .faq-section > .container {
+    padding-inline: 40px;
+  }
+
+  .faq-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .faq-left {
+    display: contents;
+  }
+
+  .faq-left h2 {
+    order: 1;
+    margin: 0;
+  }
+
+  .accordion {
+    order: 2;
+    width: 100%;
+  }
+
+  .faq-intro-card {
+    box-sizing: border-box;
+    order: 3;
+    width: 100%;
+    max-width: none;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 0 22px;
+    padding: 40px 40px 20px;
+  }
+
+  .faq-intro-card h3,
+  .faq-intro-card > p:not(.faq-consult-caption) {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .faq-intro-card > p:not(.faq-consult-caption) {
+    margin-bottom: 25px;
+  }
+
+  .faq-intro-card .button {
+    margin: 0 0 22px;
+    min-width: 165px;
+  }
+
+  .faq-consult-wrap {
+    display: flex;
+    flex-direction: column;
+    margin-top: 0;
+  }
+}
