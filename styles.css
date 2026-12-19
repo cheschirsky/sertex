@@ -2459,8 +2459,15 @@ button.review-more {
 
 .mobile-menu-button .menu-btn-close {
   display: none;
-  font-size: 22px;
-  line-height: 1;
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  font-size: 0;
+  line-height: 0;
+  background-image: url("assets/icons/close-white.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
 }
 
 .mobile-menu-button.open .menu-btn-burger {
@@ -2468,7 +2475,7 @@ button.review-more {
 }
 
 .mobile-menu-button.open .menu-btn-close {
-  display: inline;
+  display: inline-flex;
 }
 
 .mobile-menu-button:hover,
@@ -3791,7 +3798,6 @@ body.drawer-open {
     color: #3c4e67;
     font-family: "Onest", sans-serif;
     font-size: 20px;
-    font-weight: 300;
     line-height: 28px;
   }
 
