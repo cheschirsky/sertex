@@ -188,7 +188,6 @@ a[href^="mailto:"]:hover img {
   filter: none !important;
 }
 
-
 /* 3. Контейнер и типографика */
 
 .container {
@@ -525,8 +524,6 @@ p a:not([class]):hover {
 
 .site-header.is-fixed .nav-fixed-cta {
   height: 44px;
-  padding: 10px 24px;
-  font-size: 15px;
   white-space: nowrap;
   width: 168px;
   display: inline-flex;
@@ -2592,7 +2589,7 @@ button.review-more {
   height: auto;
 }
 
-/* Шапка, меню и навигация */
+/* 20. Дополнительные настройки шапки и навигации */
 
 .nav-dropdown-card .nav-about-center::before,
 .nav-dropdown-card .nav-about-center::after {
@@ -3182,7 +3179,7 @@ body.drawer-open {
   overflow: hidden;
 }
 
-/* Первый экран и преимущества */
+/* 21. Дополнительные настройки первого экрана */
 
 .hero-layout {
   display: grid;
@@ -3280,9 +3277,7 @@ body.drawer-open {
   line-height: 1.5;
 }
 
-
-
-/* Отрасли */
+/* 22. Карточки и блок отраслей */
 
 .industries-bottom-action {
   display: none;
@@ -3385,7 +3380,7 @@ body.drawer-open {
   inset: 0;
   right: 0;
   border-radius: inherit;
-  background: rgb(25 97 204 / 24%);
+  background: rgb(7 40 73 / 38%);
 }
 
 .industry-card-image::after {
@@ -3399,11 +3394,13 @@ body.drawer-open {
 }
 
 .industry-card:hover .industry-card-image::before,
-.industry-card:hover .industry-card-image::after {
+.industry-card:hover .industry-card-image::after,
+.industry-card:focus-visible .industry-card-image::before,
+.industry-card:focus-visible .industry-card-image::after {
   opacity: 1;
 }
 
-/* О компании и партнёрские лаборатории */
+/* 23. Дополнительные настройки блока «О компании» */
 
 .about-section {
   position: relative;
@@ -3674,7 +3671,7 @@ body.drawer-open {
   text-decoration: none;
 }
 
-/* Этапы работы */
+/* 24. Дополнительные настройки этапов работы */
 
 .process-section {
   position: relative;
@@ -3871,7 +3868,7 @@ body.drawer-open {
   margin-top: -28px;
 }
 
-/* Эксперты и слайдер */
+/* 25. Дополнительные настройки экспертов и слайдера */
 
 .expert-photo {
   position: relative;
@@ -4125,7 +4122,7 @@ body.drawer-open {
   display: none;
 }
 
-/* Частые вопросы */
+/* 26. Дополнительные настройки FAQ */
 
 .faq-section {
   background: var(--background);
@@ -4249,7 +4246,7 @@ body.drawer-open {
   line-height: 1.3;
 }
 
-/* Статьи и новости */
+/* 27. Дополнительные настройки статей и новостей */
 
 .articles-section {
   position: relative;
@@ -4408,7 +4405,7 @@ body.drawer-open {
   border-radius: 32px;
 }
 
-/* Нижний блок консультации и карточка консультанта */
+/* 28. Дополнительные настройки нижней консультации и форм */
 
 .bottom-form .consent.full {
   grid-column: 1 / -1;
@@ -4517,7 +4514,7 @@ body.drawer-open {
   transition: border-color 180ms ease, background-color 180ms ease;
 }
 
-/* Состояния полей во всех контактных формах */
+/* 29. Состояния полей контактных форм */
 .inline-form input:not([type="checkbox"]):not([type="radio"]),
 .bottom-form input:not([type="checkbox"]):not([type="radio"]),
 .application-form input:not([type="checkbox"]):not([type="radio"]),
@@ -4650,7 +4647,7 @@ body.drawer-open {
   font: 400 17px/1.52 "Onest", sans-serif;
 }
 
-/* Подвал */
+/* 30. Дополнительные настройки подвала */
 
 .socials a.social-vk { background: #2787f5; }
 
