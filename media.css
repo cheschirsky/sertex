@@ -465,9 +465,6 @@ flex: none;
     width: 370px;
   }
 
-  .accordion {
-  }
-
   .articles-layout {
     grid-template-columns: minmax(0, 1fr) 300px;
     gap: 40px;
