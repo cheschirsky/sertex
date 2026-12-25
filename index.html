@@ -71,7 +71,7 @@
 <div class="nav-inner">
       <div class="nav-primary-actions">
         <div class="nav-mega-trigger" data-mega="services">
-          <a class="button services-button" href="#services">
+          <a class="button services-button" href="#">
             <span class="menu-icon-frame" aria-hidden="true">
               <img class="menu-icon" src="assets/icons/menu-blue-small.svg" alt="" />
             </span>
@@ -85,22 +85,22 @@
       </div>
 
       <div class="nav-links">
-      <a class="nav-hide-fixed" href="#services">Сертификаты</a>
-      <a class="nav-hide-fixed" href="#services">Декларации</a>
-      <a class="nav-hide-fixed" href="#services">СГР</a>
-      <a href="#services">Маркетплейсам</a>
-      <a href="#process">Испытания</a>
+      <a class="nav-hide-fixed" href="#">Сертификаты</a>
+      <a class="nav-hide-fixed" href="#">Декларации</a>
+      <a class="nav-hide-fixed" href="#">СГР</a>
+      <a href="#">Маркетплейсам</a>
+      <a href="#">Испытания</a>
       <div class="nav-dropdown">
-      <a href="#about" class="nav-dropdown-toggle">О компании<img class="nav-dropdown-arrow" src="assets/icons/arrow-down-small.svg" alt="" aria-hidden="true"></a>
+      <a href="#" class="nav-dropdown-toggle">О компании<img class="nav-dropdown-arrow" src="assets/icons/arrow-down-small.svg" alt="" aria-hidden="true"></a>
       <div class="nav-dropdown-card">
-        <a href="#about">О центре</a>
+        <a href="#">О центре</a>
         <a href="experts.html">Эксперты</a>
-        <a href="#articles">Блог</a>
-        <a href="#articles">Новости</a>
+        <a href="#">Блог</a>
+        <a href="#">Новости</a>
       </div>
       </div>
-      <a href="#consultation">Цены</a>
-      <a href="#footer">Контакты</a>
+      <a href="#">Цены</a>
+      <a href="#">Контакты</a>
     </div>
 
     <!-- Правая часть для фиксированной шапки -->
@@ -153,43 +153,43 @@
       </form>
 
       <!-- Уровень 1 -->
-      <div class="mobile-level active" data-level="root">
+      <div class="mobile-level-1 active" data-level="root">
         <ul class="mobile-nav-list">
-          <li><button type="button" data-go="services"><span class="m-icon-lines"></span>Все услуги<i class="m-arr">→</i></button></li>
-          <li><button type="button" data-go="industries">Отрасли<i class="m-arr">→</i></button></li>
-          <li><a href="#services" data-close-drawer>Маркетплейсам</a></li>
-          <li><a href="#process" data-close-drawer>Испытания</a></li>
-          <li><button type="button" data-go="about">О компании<i class="m-arr">→</i></button></li>
-          <li><a href="#footer" data-close-drawer>Контакты</a></li>
+          <li><button type="button" data-go="services"><span class="m-icon-lines"></span>Все услуги<i class="m-arr"><img src="assets/icons/arrow-right-white-small.svg" alt="" aria-hidden="true"></i></button></li>
+          <li><button type="button" data-go="industries">Отрасли<i class="m-arr"><img src="assets/icons/arrow-right-white-small.svg" alt="" aria-hidden="true"></i></button></li>
+          <li><a href="#" data-close-drawer>Маркетплейсам</a></li>
+          <li><a href="#" data-close-drawer>Испытания</a></li>
+          <li><button type="button" data-go="about">О компании<i class="m-arr"><img src="assets/icons/arrow-right-white-small.svg" alt="" aria-hidden="true"></i></button></li>
+          <li><a href="#" data-close-drawer>Контакты</a></li>
         </ul>
       </div>
 
       <!-- Уровень 2: Услуги -->
-      <div class="mobile-level" data-level="services" hidden>
-        <button class="mobile-back" type="button" data-back="root">← <span>/ Все услуги</span></button>
+      <div class="mobile-level-2" data-level="services" hidden>
+        <button class="mobile-back" type="button" data-back="root"><img class="mobile-back-arrow" src="assets/icons/arrow-right-white-small.svg" alt="" aria-hidden="true"> <span>/&nbsp;&nbsp;Все услуги</span></button>
         <ul class="mobile-nav-list" id="mobile-service-cats"></ul>
       </div>
 
       <!-- Уровень 3: Подуслуги -->
-      <div class="mobile-level" data-level="service-sub" hidden>
-        <button class="mobile-back" type="button" data-back="services">← <span id="mobile-sub-title">/ Услуги</span></button>
+      <div class="mobile-level-2" data-level="service-sub" hidden>
+        <button class="mobile-back" type="button" data-back="services"><img class="mobile-back-arrow" src="assets/icons/arrow-right-white-small.svg" alt="" aria-hidden="true"> <span id="mobile-sub-title">/&nbsp;&nbsp;Услуги</span></button>
         <ul class="mobile-sub-list" id="mobile-service-sub"></ul>
       </div>
 
       <!-- Уровень 2: Отрасли -->
-      <div class="mobile-level" data-level="industries" hidden>
-        <button class="mobile-back" type="button" data-back="root">← <span>/ Отрасли</span></button>
+      <div class="mobile-level-2" data-level="industries" hidden>
+        <button class="mobile-back" type="button" data-back="root"><img class="mobile-back-arrow" src="assets/icons/arrow-right-white-small.svg" alt="" aria-hidden="true"> <span>/&nbsp;&nbsp;Отрасли</span></button>
         <ul class="mobile-sub-list" id="mobile-industries-list"></ul>
       </div>
 
       <!-- Уровень 2: О компании -->
-      <div class="mobile-level" data-level="about" hidden>
-        <button class="mobile-back" type="button" data-back="root">← <span>/ О компании</span></button>
+      <div class="mobile-level-2" data-level="about" hidden>
+        <button class="mobile-back" type="button" data-back="root"><img class="mobile-back-arrow" src="assets/icons/arrow-right-white-small.svg" alt="" aria-hidden="true"> <span>/&nbsp;&nbsp;О компании</span></button>
         <ul class="mobile-nav-list">
-          <li><a href="#about" data-close-drawer>О центре</a></li>
+          <li><a href="#" data-close-drawer>О центре</a></li>
           <li><a href="experts.html" data-close-drawer>Эксперты</a></li>
-          <li><a href="#articles" data-close-drawer>Блог</a></li>
-          <li><a href="#articles" data-close-drawer>Новости</a></li>
+          <li><a href="#" data-close-drawer>Блог</a></li>
+          <li><a href="#" data-close-drawer>Новости</a></li>
         </ul>
       </div>
 
@@ -336,10 +336,9 @@
         <div class="container">
           <div class="section-heading heading-row">
             <div>
-              <h2>Документы и требования<br /><span>по отраслям</span></h2>
+              <h2>Документы и требования <br><span>по отраслям</span></h2>
               <p>
-                Выберите категорию — на отраслевой странице собраны<br />
-                применимые документы, испытания и требования.
+                Выберите категорию — на отраслевой странице собраны применимые документы, испытания и требования.
               </p>
             </div>
             <a class="button button-outline" href="industries.html">
@@ -350,43 +349,43 @@
 
           <div class="industry-grid">
             <a class="industry-card" href="#consultation">
-              <img src="assets/industry/industry-food.webp" alt="" />
+              <div class="industry-card-image"><img src="assets/industry/industry-food.webp" alt="" /></div>
               <span>Пищевая продукция</span>
             </a>
             <a class="industry-card" href="#consultation">
-              <img src="assets/industry/industry-cosmetics.webp" alt="" />
+              <div class="industry-card-image"><img src="assets/industry/industry-cosmetics.webp" alt="" /></div>
               <span>Косметика и парфюмерия</span>
             </a>
             <a class="industry-card" href="#consultation">
-              <img src="assets/industry/industry-chemistry.webp" alt="" />
+              <div class="industry-card-image"><img src="assets/industry/industry-chemistry.webp" alt="" /></div>
               <span>Химическая продукция</span>
             </a>
             <a class="industry-card" href="#consultation">
-              <img src="assets/industry/industry-paper.webp" alt="" />
+              <div class="industry-card-image"><img src="assets/industry/industry-paper.webp" alt="" /></div>
               <span>Упаковка</span>
             </a>
             <a class="industry-card" href="#consultation">
-              <img src="assets/industry/industry-textile.webp" alt="" />
+              <div class="industry-card-image"><img src="assets/industry/industry-textile.webp" alt="" /></div>
               <span>Лёгкая промышленность</span>
             </a>
             <a class="industry-card" href="#consultation">
-              <img src="assets/industry/industry-electronics.webp" alt="" />
+              <div class="industry-card-image"><img src="assets/industry/industry-electronics.webp" alt="" /></div>
               <span>Электроника</span>
             </a>
             <a class="industry-card" href="#consultation">
-              <img src="assets/industry/industry-toys.webp" alt="" />
+              <div class="industry-card-image"><img src="assets/industry/industry-toys.webp" alt="" /></div>
               <span>Игрушки</span>
             </a>
             <a class="industry-card" href="#consultation">
-              <img src="assets/industry/industry-baby.webp" alt="" />
+              <div class="industry-card-image"><img src="assets/industry/industry-baby.webp" alt="" /></div>
               <span>Детские товары</span>
             </a>
             <a class="industry-card" href="#consultation">
-              <img src="assets/industry/industry-machines.webp" alt="" />
+              <div class="industry-card-image"><img src="assets/industry/industry-machines.webp" alt="" /></div>
               <span>Машины и оборудование</span>
             </a>
             <a class="industry-card" href="#consultation">
-              <img src="assets/industry/industry-oil.webp" alt="" />
+              <div class="industry-card-image"><img src="assets/industry/industry-oil.webp" alt="" /></div>
               <span>Смазочные материалы</span>
             </a>
           </div>
@@ -477,14 +476,16 @@
                 <img src="assets/il-mskts.png" alt="МСК ТС" />
                 <span>Испытательная лаборатория «МСК ТС»</span>
                 <a href="#" aria-label="Сайт лаборатории МСК ТС">
-                  il-mskts.ru <span aria-hidden="true">↗</span>
+                  <span class="partner-lab-link-text">il-mskts.ru</span>
+                  <span class="partner-lab-link-arrow" aria-hidden="true">↗</span>
                 </a>
               </div>
               <div class="partner-lab-card">
                 <img src="assets/il-biim.png" alt="ИЛ БИИМ" />
                 <span>Испытательная лаборатория «ИЛ БИИМ»</span>
                 <a href="#" aria-label="Сайт лаборатории ИЛ БИИМ">
-                  ilbiim.clients.site <span aria-hidden="true">↗</span>
+                  <span class="partner-lab-link-text">ilbiim.clients.site</span>
+                  <span class="partner-lab-link-arrow" aria-hidden="true">↗</span>
                 </a>
               </div>
             </div>

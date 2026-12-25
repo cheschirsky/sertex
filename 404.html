@@ -147,38 +147,38 @@
       </form>
 
       <!-- Уровень 1 -->
-      <div class="mobile-level active" data-level="root">
+      <div class="mobile-level-1 active" data-level="root">
         <ul class="mobile-nav-list">
-          <li><button type="button" data-go="services"><span class="m-icon-lines"></span>Все услуги<i class="m-arr">→</i></button></li>
-          <li><button type="button" data-go="industries">Отрасли<i class="m-arr">→</i></button></li>
+          <li><button type="button" data-go="services"><span class="m-icon-lines"></span>Все услуги<i class="m-arr"><img src="assets/icons/arrow-right-white-small.svg" alt="" aria-hidden="true"></i></button></li>
+          <li><button type="button" data-go="industries">Отрасли<i class="m-arr"><img src="assets/icons/arrow-right-white-small.svg" alt="" aria-hidden="true"></i></button></li>
           <li><a href="index.html#services" data-close-drawer>Маркетплейсам</a></li>
           <li><a href="index.html#process" data-close-drawer>Испытания</a></li>
-          <li><button type="button" data-go="about">О компании<i class="m-arr">→</i></button></li>
+          <li><button type="button" data-go="about">О компании<i class="m-arr"><img src="assets/icons/arrow-right-white-small.svg" alt="" aria-hidden="true"></i></button></li>
           <li><a href="index.html#footer" data-close-drawer>Контакты</a></li>
         </ul>
       </div>
 
       <!-- Уровень 2: Услуги -->
-      <div class="mobile-level" data-level="services" hidden>
-        <button class="mobile-back" type="button" data-back="root">← <span>/ Все услуги</span></button>
+      <div class="mobile-level-2" data-level="services" hidden>
+        <button class="mobile-back" type="button" data-back="root"><img class="mobile-back-arrow" src="assets/icons/arrow-right-white-small.svg" alt="" aria-hidden="true"> <span>/&nbsp;&nbsp;Все услуги</span></button>
         <ul class="mobile-nav-list" id="mobile-service-cats"></ul>
       </div>
 
       <!-- Уровень 3: Подуслуги -->
-      <div class="mobile-level" data-level="service-sub" hidden>
-        <button class="mobile-back" type="button" data-back="services">← <span id="mobile-sub-title">/ Услуги</span></button>
+      <div class="mobile-level-2" data-level="service-sub" hidden>
+        <button class="mobile-back" type="button" data-back="services"><img class="mobile-back-arrow" src="assets/icons/arrow-right-white-small.svg" alt="" aria-hidden="true"> <span id="mobile-sub-title">/&nbsp;&nbsp;Услуги</span></button>
         <ul class="mobile-sub-list" id="mobile-service-sub"></ul>
       </div>
 
       <!-- Уровень 2: Отрасли -->
-      <div class="mobile-level" data-level="industries" hidden>
-        <button class="mobile-back" type="button" data-back="root">← <span>/ Отрасли</span></button>
+      <div class="mobile-level-2" data-level="industries" hidden>
+        <button class="mobile-back" type="button" data-back="root"><img class="mobile-back-arrow" src="assets/icons/arrow-right-white-small.svg" alt="" aria-hidden="true"> <span>/&nbsp;&nbsp;Отрасли</span></button>
         <ul class="mobile-sub-list" id="mobile-industries-list"></ul>
       </div>
 
       <!-- Уровень 2: О компании -->
-      <div class="mobile-level" data-level="about" hidden>
-        <button class="mobile-back" type="button" data-back="root">← <span>/ О компании</span></button>
+      <div class="mobile-level-2" data-level="about" hidden>
+        <button class="mobile-back" type="button" data-back="root"><img class="mobile-back-arrow" src="assets/icons/arrow-right-white-small.svg" alt="" aria-hidden="true"> <span>/&nbsp;&nbsp;О компании</span></button>
         <ul class="mobile-nav-list">
           <li><a href="index.html#about" data-close-drawer>О центре</a></li>
           <li><a href="experts.html" data-close-drawer>Эксперты</a></li>

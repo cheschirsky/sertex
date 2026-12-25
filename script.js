@@ -311,7 +311,7 @@ $(function () {
 
     $mobCats.append(
       '<li><button type="button" data-open-sub="' + index + '">' +
-      category.title + '<i class="m-arr">→</i></button></li>'
+      category.title + '<i class="m-arr"><img src="assets/icons/arrow-right-white-small.svg" alt="" aria-hidden="true"></i></button></li>'
     );
   });
 
@@ -347,11 +347,15 @@ $(function () {
     }
   });
 
-  $(".main-nav").on("mouseleave", function () {
+  function scheduleMegaClose() {
     closeMegaTimer = window.setTimeout(function () {
       showMega(null);
     }, 180);
-  });
+  }
+
+  // Keep the menu open only while the pointer is on its trigger or dropdown.
+  // The short delay lets the pointer cross the small gap between them.
+  $(".nav-mega-trigger, .mega-menus-wrap").on("mouseleave", scheduleMegaClose);
 
   $(".mega-menus-wrap").on("mouseenter", function () {
     window.clearTimeout(closeMegaTimer);
@@ -376,11 +380,13 @@ $(function () {
   const $drawer = $("#mobile-drawer");
 
   function showDrawerLevel(level) {
-    $(".mobile-level")
+    $drawer.find(".mobile-search-form").toggleClass("is-hidden", level !== "root");
+
+    $("[data-level]")
       .prop("hidden", true)
       .removeClass("active");
 
-    $('.mobile-level[data-level="' + level + '"]')
+    $('[data-level="' + level + '"]')
       .prop("hidden", false)
       .addClass("active");
   }
@@ -553,7 +559,7 @@ $(function () {
   const $mainNav = $header.find(".main-nav");
 
   function updateFixedHeader() {
-    const isMobile = window.innerWidth <= 640;
+    const isMobile = window.innerWidth <= 767;
     const scrollTop = $(window).scrollTop();
     const triggerPoint = isMobile ? 20 : ($topbar.outerHeight() || 78);
     const shouldFix = scrollTop > triggerPoint;
@@ -569,9 +575,11 @@ $(function () {
       ? 70
       : window.innerWidth <= 900
         ? 68
-        : window.innerWidth <= 1100
-          ? 78
-          : 74;
+        : window.innerWidth <= 959
+          ? 68
+          : window.innerWidth <= 1199
+            ? 86
+            : 74;
 
     document.documentElement.style.setProperty(
       "--fixed-header-offset",

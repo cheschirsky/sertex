@@ -149,38 +149,38 @@
       </form>
 
       <!-- Уровень 1 -->
-      <div class="mobile-level active" data-level="root">
+      <div class="mobile-level-1 active" data-level="root">
         <ul class="mobile-nav-list">
-          <li><button type="button" data-go="services"><span class="m-icon-lines"></span>Все услуги<i class="m-arr">→</i></button></li>
-          <li><button type="button" data-go="industries">Отрасли<i class="m-arr">→</i></button></li>
+          <li><button type="button" data-go="services"><span class="m-icon-lines"></span>Все услуги<i class="m-arr"><img src="assets/icons/arrow-right-white-small.svg" alt="" aria-hidden="true"></i></button></li>
+          <li><button type="button" data-go="industries">Отрасли<i class="m-arr"><img src="assets/icons/arrow-right-white-small.svg" alt="" aria-hidden="true"></i></button></li>
           <li><a href="index.html#services" data-close-drawer>Маркетплейсам</a></li>
           <li><a href="index.html#process" data-close-drawer>Испытания</a></li>
-          <li><button type="button" data-go="about">О компании<i class="m-arr">→</i></button></li>
+          <li><button type="button" data-go="about">О компании<i class="m-arr"><img src="assets/icons/arrow-right-white-small.svg" alt="" aria-hidden="true"></i></button></li>
           <li><a href="index.html#footer" data-close-drawer>Контакты</a></li>
         </ul>
       </div>
 
       <!-- Уровень 2: Услуги -->
-      <div class="mobile-level" data-level="services" hidden>
-        <button class="mobile-back" type="button" data-back="root">← <span>/ Все услуги</span></button>
+      <div class="mobile-level-2" data-level="services" hidden>
+        <button class="mobile-back" type="button" data-back="root"><img class="mobile-back-arrow" src="assets/icons/arrow-right-white-small.svg" alt="" aria-hidden="true"> <span>/&nbsp;&nbsp;Все услуги</span></button>
         <ul class="mobile-nav-list" id="mobile-service-cats"></ul>
       </div>
 
       <!-- Уровень 3: Подуслуги -->
-      <div class="mobile-level" data-level="service-sub" hidden>
-        <button class="mobile-back" type="button" data-back="services">← <span id="mobile-sub-title">/ Услуги</span></button>
+      <div class="mobile-level-2" data-level="service-sub" hidden>
+        <button class="mobile-back" type="button" data-back="services"><img class="mobile-back-arrow" src="assets/icons/arrow-right-white-small.svg" alt="" aria-hidden="true"> <span id="mobile-sub-title">/&nbsp;&nbsp;Услуги</span></button>
         <ul class="mobile-sub-list" id="mobile-service-sub"></ul>
       </div>
 
       <!-- Уровень 2: Отрасли -->
-      <div class="mobile-level" data-level="industries" hidden>
-        <button class="mobile-back" type="button" data-back="root">← <span>/ Отрасли</span></button>
+      <div class="mobile-level-2" data-level="industries" hidden>
+        <button class="mobile-back" type="button" data-back="root"><img class="mobile-back-arrow" src="assets/icons/arrow-right-white-small.svg" alt="" aria-hidden="true"> <span>/&nbsp;&nbsp;Отрасли</span></button>
         <ul class="mobile-sub-list" id="mobile-industries-list"></ul>
       </div>
 
       <!-- Уровень 2: О компании -->
-      <div class="mobile-level" data-level="about" hidden>
-        <button class="mobile-back" type="button" data-back="root">← <span>/ О компании</span></button>
+      <div class="mobile-level-2" data-level="about" hidden>
+        <button class="mobile-back" type="button" data-back="root"><img class="mobile-back-arrow" src="assets/icons/arrow-right-white-small.svg" alt="" aria-hidden="true"> <span>/&nbsp;&nbsp;О компании</span></button>
         <ul class="mobile-nav-list">
           <li><a href="index.html#about" data-close-drawer>О центре</a></li>
           <li><a href="experts.html" data-close-drawer>Эксперты</a></li>
@@ -204,33 +204,33 @@
     <p>Подбираем документы, испытания и подтверждение соответствия с учётом особенностей вашей продукции</p>
    </div>
    <div class="industries-page-grid">
-    <a class="industry-card" href="index.html#consultation"><img src="assets/industry/industry-food.webp" alt="" loading="lazy"><span>Пищевая продукция</span></a>
-    <a class="industry-card" href="index.html#consultation"><img src="assets/industry/industry-cosmetics.webp" alt="" loading="lazy"><span>Косметика и парфюмерия</span></a>
-    <a class="industry-card" href="index.html#consultation"><img src="assets/industry/industry-chemistry.webp" alt="" loading="lazy"><span>Химическая продукция</span></a>
-    <a class="industry-card" href="index.html#consultation"><img src="assets/industry/industry-paper.webp" alt="" loading="lazy"><span>Упаковка</span></a>
-    <a class="industry-card" href="index.html#consultation"><img src="assets/industry/industry-textile.webp" alt="" loading="lazy"><span>Лёгкая промышленность</span></a>
-    <a class="industry-card" href="index.html#consultation"><img src="assets/industry/industry-electronics.webp" alt="" loading="lazy"><span>Электроника</span></a>
-    <a class="industry-card" href="index.html#consultation"><img src="assets/industry/industry-toys.webp" alt="" loading="lazy"><span>Игрушки</span></a>
-    <a class="industry-card" href="index.html#consultation"><img src="assets/industry/industry-baby.webp" alt="" loading="lazy"><span>Детские товары</span></a>
-    <a class="industry-card" href="index.html#consultation"><img src="assets/industry/industry-machines.webp" alt="" loading="lazy"><span>Машины и оборудование</span></a>
-    <a class="industry-card" href="index.html#consultation"><img src="assets/industry/industry-oil.webp" alt="" loading="lazy"><span>Смазочные материалы</span></a>
-    <a class="industry-card" href="index.html#consultation"><img src="assets/industry/industry-protective-equipment.webp" alt="" loading="lazy"><span>Средства индивидуальной защиты (СИЗ)</span></a>
-    <a class="industry-card" href="index.html#consultation"><img src="assets/industry/industry-medical-equipment.webp" alt="" loading="lazy"><span>Медоборудование и инструменты</span></a>
-    <a class="industry-card" href="index.html#consultation"><img src="assets/industry/industry-sanitary-ware.webp" alt="" loading="lazy"><span>Сантехника</span></a>
-    <a class="industry-card" href="index.html#consultation"><img src="assets/industry/industry-pipes-and-fittings.webp" alt="" loading="lazy"><span>Трубы и фитинги</span></a>
-    <a class="industry-card" href="index.html#consultation"><img src="assets/industry/industry-tires.webp" alt="" loading="lazy"><span>Шины</span></a>
-    <a class="industry-card" href="index.html#consultation"><img src="assets/industry/industry-automotive-components.webp" alt="" loading="lazy"><span>Автозапчасти и комплектующие</span></a>
-    <a class="industry-card" href="index.html#consultation"><img src="assets/industry/industry-sports-equipment.webp" alt="" loading="lazy"><span>Спортивные товары и инвентарь</span></a>
-    <a class="industry-card" href="index.html#consultation"><img src="assets/industry/industry-pet-products.webp" alt="" loading="lazy"><span>Товары для животных</span></a>
-    <a class="industry-card" href="index.html#consultation"><img src="assets/industry/industry-household-chemicals.webp" alt="" loading="lazy"><span>Бытовая химия</span></a>
-    <a class="industry-card" href="index.html#consultation"><img src="assets/industry/industry-household-goods.webp" alt="" loading="lazy"><span>Товары для дома</span></a>
-    <a class="industry-card" href="index.html#consultation"><img src="assets/industry/industry-dietary-supplements.webp" alt="" loading="lazy"><span>БАДы и продукты спортивного питания</span></a>
-    <a class="industry-card" href="index.html#consultation"><img src="assets/industry/industry-garden-equipment.webp" alt="" loading="lazy"><span>Садово-огородный инвентарь</span></a>
-    <a class="industry-card" href="index.html#consultation"><img src="assets/industry/industry-office-supplies.webp" alt="" loading="lazy"><span>Канцелярские товары</span></a>
-    <a class="industry-card" href="index.html#consultation"><img src="assets/industry/industry-it-equipment.webp" alt="" loading="lazy"><span>ИТ-оборудование</span></a>
-    <a class="industry-card" href="index.html#consultation"><img src="assets/industry/industry-metal-products.webp" alt="" loading="lazy"><span>Металлопрокат</span></a>
-    <a class="industry-card" href="index.html#consultation"><img src="assets/industry/industry-construction-materials.webp" alt="" loading="lazy"><span>Строительные материалы</span></a>
-    <a class="industry-card" href="index.html#consultation"><img src="assets/industry/industry-furniture.webp" alt="" loading="lazy"><span>Мебельная продукция</span></a>
+    <a class="industry-card" href="index.html#consultation"><div class="industry-card-image"><img src="assets/industry/industry-food.webp" alt="" loading="lazy"></div><span>Пищевая продукция</span></a>
+    <a class="industry-card" href="index.html#consultation"><div class="industry-card-image"><img src="assets/industry/industry-cosmetics.webp" alt="" loading="lazy"></div><span>Косметика и парфюмерия</span></a>
+    <a class="industry-card" href="index.html#consultation"><div class="industry-card-image"><img src="assets/industry/industry-chemistry.webp" alt="" loading="lazy"></div><span>Химическая продукция</span></a>
+    <a class="industry-card" href="index.html#consultation"><div class="industry-card-image"><img src="assets/industry/industry-paper.webp" alt="" loading="lazy"></div><span>Упаковка</span></a>
+    <a class="industry-card" href="index.html#consultation"><div class="industry-card-image"><img src="assets/industry/industry-textile.webp" alt="" loading="lazy"></div><span>Лёгкая промышленность</span></a>
+    <a class="industry-card" href="index.html#consultation"><div class="industry-card-image"><img src="assets/industry/industry-electronics.webp" alt="" loading="lazy"></div><span>Электроника</span></a>
+    <a class="industry-card" href="index.html#consultation"><div class="industry-card-image"><img src="assets/industry/industry-toys.webp" alt="" loading="lazy"></div><span>Игрушки</span></a>
+    <a class="industry-card" href="index.html#consultation"><div class="industry-card-image"><img src="assets/industry/industry-baby.webp" alt="" loading="lazy"></div><span>Детские товары</span></a>
+    <a class="industry-card" href="index.html#consultation"><div class="industry-card-image"><img src="assets/industry/industry-machines.webp" alt="" loading="lazy"></div><span>Машины и оборудование</span></a>
+    <a class="industry-card" href="index.html#consultation"><div class="industry-card-image"><img src="assets/industry/industry-oil.webp" alt="" loading="lazy"></div><span>Смазочные материалы</span></a>
+    <a class="industry-card" href="index.html#consultation"><div class="industry-card-image"><img src="assets/industry/industry-protective-equipment.webp" alt="" loading="lazy"></div><span>Средства индивидуальной защиты (СИЗ)</span></a>
+    <a class="industry-card" href="index.html#consultation"><div class="industry-card-image"><img src="assets/industry/industry-medical-equipment.webp" alt="" loading="lazy"></div><span>Медоборудование и инструменты</span></a>
+    <a class="industry-card" href="index.html#consultation"><div class="industry-card-image"><img src="assets/industry/industry-sanitary-ware.webp" alt="" loading="lazy"></div><span>Сантехника</span></a>
+    <a class="industry-card" href="index.html#consultation"><div class="industry-card-image"><img src="assets/industry/industry-pipes-and-fittings.webp" alt="" loading="lazy"></div><span>Трубы и фитинги</span></a>
+    <a class="industry-card" href="index.html#consultation"><div class="industry-card-image"><img src="assets/industry/industry-tires.webp" alt="" loading="lazy"></div><span>Шины</span></a>
+    <a class="industry-card" href="index.html#consultation"><div class="industry-card-image"><img src="assets/industry/industry-automotive-components.webp" alt="" loading="lazy"></div><span>Автозапчасти и комплектующие</span></a>
+    <a class="industry-card" href="index.html#consultation"><div class="industry-card-image"><img src="assets/industry/industry-sports-equipment.webp" alt="" loading="lazy"></div><span>Спортивные товары и инвентарь</span></a>
+    <a class="industry-card" href="index.html#consultation"><div class="industry-card-image"><img src="assets/industry/industry-pet-products.webp" alt="" loading="lazy"></div><span>Товары для животных</span></a>
+    <a class="industry-card" href="index.html#consultation"><div class="industry-card-image"><img src="assets/industry/industry-household-chemicals.webp" alt="" loading="lazy"></div><span>Бытовая химия</span></a>
+    <a class="industry-card" href="index.html#consultation"><div class="industry-card-image"><img src="assets/industry/industry-household-goods.webp" alt="" loading="lazy"></div><span>Товары для дома</span></a>
+    <a class="industry-card" href="index.html#consultation"><div class="industry-card-image"><img src="assets/industry/industry-dietary-supplements.webp" alt="" loading="lazy"></div><span>БАДы и продукты спортивного питания</span></a>
+    <a class="industry-card" href="index.html#consultation"><div class="industry-card-image"><img src="assets/industry/industry-garden-equipment.webp" alt="" loading="lazy"></div><span>Садово-огородный инвентарь</span></a>
+    <a class="industry-card" href="index.html#consultation"><div class="industry-card-image"><img src="assets/industry/industry-office-supplies.webp" alt="" loading="lazy"></div><span>Канцелярские товары</span></a>
+    <a class="industry-card" href="index.html#consultation"><div class="industry-card-image"><img src="assets/industry/industry-it-equipment.webp" alt="" loading="lazy"></div><span>ИТ-оборудование</span></a>
+    <a class="industry-card" href="index.html#consultation"><div class="industry-card-image"><img src="assets/industry/industry-metal-products.webp" alt="" loading="lazy"></div><span>Металлопрокат</span></a>
+    <a class="industry-card" href="index.html#consultation"><div class="industry-card-image"><img src="assets/industry/industry-construction-materials.webp" alt="" loading="lazy"></div><span>Строительные материалы</span></a>
+    <a class="industry-card" href="index.html#consultation"><div class="industry-card-image"><img src="assets/industry/industry-furniture.webp" alt="" loading="lazy"></div><span>Мебельная продукция</span></a>
    </div>
   </div>
  </section>
