@@ -1,6 +1,22 @@
 /* Адаптивные стили по диапазонам ширины экрана */
 /* 1. Десктоп и небольшие ноутбуки — до 1370 px */
 @media (max-width: 1370px) {
+  .error-main {
+    padding: 80px 24px 48px;
+}
+  .error-layout {grid-template-columns: 516px auto;gap: 16px;}
+  .error-illustration img {
+    
+margin-right: 50px;
+    
+margin-bottom: 40px;
+  }
+
+  .error-copy {
+    margin-top: -32px;
+}
+  .error-code {margin: -35px 63px 0 0;}
+
   .site-footer > .container {
     max-width: 1200px;
   }
@@ -639,6 +655,21 @@ flex: none;
 
 /* 2. Компактные ноутбуки и планшеты — до 1199 px */
 @media (max-width: 1199px) {
+  .error-layout {grid-template-columns: 420px auto;}
+
+      .error-code{
+        margin: -10px 60px 0 0;
+    }
+      .error-copy {
+        margin-top: -40px;
+    }
+  .error-copy > p {
+    margin: 0 0 38px;
+}
+  .error-main {
+        padding: 80px 24px 40px;
+    }
+
   .header-location,
     .header-email {
     display: none;
@@ -1413,19 +1444,8 @@ flex: none;
     padding-inline: 40px;
   }
 
-  .section,
-  .about-section {
+  .section {
     padding-block: 56px;
-  }
-
-  .services-section,
-  .reviews-section,
-  .process-section,
-  .experts-section,
-  .articles-section,
-  .bottom-cta,
-  .consultation-band,
-  .about-section {
     border-radius: 40px;
   }
 
@@ -1861,8 +1881,7 @@ flex: none;
         margin: 0 0 -6px;
     }
 
-  .section,
-    .about-section {
+  .section {
     padding-block: 75px;
   }
 
@@ -2457,6 +2476,21 @@ padding: 32px 0;
   .footer-legal a {
     gap: 8px;
   }
+
+  .error-main { min-height: 0; padding: 60px 0 80px; }
+  .error-layout {grid-template-columns: 1fr;justify-items: center;gap: 0px;text-align: center;}
+  .error-illustration { width: min(100%, 420px); }
+  .error-code {
+    margin: 32px 12px 0 0;
+}
+  .error-copy {max-width: 100%;margin-top: 40px;}
+  .error-copy h1 { margin-bottom: 12px; font-size: 36px; }
+  .error-copy > p {margin-bottom: 40px;font-size: 20px;max-width: 100%;}
+  .error-copy .button { margin-inline: auto; }
+      .error-illustration img {
+        margin-right: 0px;
+        margin-bottom: 0px;
+    }
 }
 
 /* 4. Мобильные устройства — до 767 px */
@@ -2572,8 +2606,7 @@ padding: 32px 0;
       border: 0;
     }
 
-  .section,
-    .about-section {
+  .section {
     padding-block: 75px;
   }
 
@@ -3432,6 +3465,10 @@ padding: 32px 0;
     font-size: 14px;
   }
 
+  .main-nav {
+    height: 60px;
+  }
+
   .nav-inner {
     min-height: 60px;
     flex-direction: row;
@@ -3952,21 +3989,7 @@ padding: 32px 0;
     margin-right: 0;
   }
 
-  .services-section,
-    .process-section,
-    .articles-section,
-    .bottom-cta {
-    border-radius: 20px;
-  }
-
-  .experts-section,
-    .reviews-section,
-    .industries-section {
-    border-radius: 20px;
-  }
-
-  .consultation-band,
-    .about-section {
+  .section {
     border-radius: 20px;
   }
 
@@ -4121,14 +4144,14 @@ padding: 32px 0;
   .experts-page-grid .expert-card h3 { font-size: 16px; }
   .experts-page-grid .expert-categories,
   .experts-page-grid .expert-extra { font-size: 12px; }
-  .error-main { min-height: 0; padding: 42px 16px 58px; }
-  .error-layout { grid-template-columns: 1fr; gap: 18px; text-align: center; }
-  .error-illustration { min-height: clamp(220px, 34vw, 260px); }
-  .error-illustration img { width: min(88%, 390px); }
-  .error-code { font-size: clamp(132px, 27.6vw, 210px); }
-  .error-copy { margin-inline: auto; }
-  .error-copy h1 { font-size: clamp(32px, 6.85vw, 52px); }
-  .error-copy > p:not(.error-eyebrow) { font-size: 15px; }
-  .error-copy .button,
-  .error-contact { margin-inline: auto; }
+  .error-main { min-height: 0; padding: 40px 0 60px; }
+  .error-layout { max-width: 100%; gap: 12px; }
+  .error-illustration { width: min(100%, 320px); }
+  .error-code {
+    margin: 5px 10px 0 0;
+}
+  .error-copy {margin-inline: auto;margin-top: 0px;}
+  .error-copy h1 { margin-bottom: 12px; font-size: 26px; line-height: 1.2; }
+  .error-copy > p { max-width: 328px; margin: 0 auto 24px; font-size: 18px; line-height: 1.4; }
+  .error-copy .button { margin-inline: auto; }
 }

@@ -100,74 +100,6 @@ textarea:focus-visible {
   outline-offset: 3px;
 }
 
-/* Модальные окна и попапы */
-
-.modal-dialog a:not(.button):not(.modal-close):not([class^="q-social"]) {
-  color: var(--blue);
-}
-
-.modal-dialog a:hover {
-  text-decoration: none;
-}
-
-.modal-dialog .question-expert-phone a {
-  color: var(--blue);
-}
-
-.modal-dialog input:not([type="checkbox"]),
-.modal-dialog textarea {
-  padding: 15px 12px;
-}
-
-.modal-dialog :is(input, textarea, select, button) {
-  border-radius: 6px !important;
-}
-
-.modal-dialog .consent input[type="checkbox"] {
-  box-sizing: border-box;
-  width: 18px;
-  height: 18px;
-  border-radius: 3px !important;
-  padding: 0;
-}
-
-.modal-dialog .modal-close {
-  top: 20px;
-  right: 20px;
-  width: 40px;
-  height: 40px;
-  border-radius: 50% !important;
-  background: #f2f6fb;
-  color: #5e7495;
-  font-size: 22px;
-  line-height: 1;
-}
-
-.mega-close,
-#mega-services .mega-close,
-#mega-industries .mega-close,
-.modal-dialog .modal-close {
-  background: #f0f4f9;
-}
-
-.mega-close:hover,
-#mega-services .mega-close:hover,
-#mega-industries .mega-close:hover,
-.modal-dialog .modal-close:hover {
-  background: #f6faff;
-}
-
-.mega-close:hover img,
-.modal-dialog .modal-close:hover img {
-  content: url("assets/icons/close-hover.svg");
-}
-
-.modal-dialog .button,
-.modal-dialog button:not(.modal-close) {
-  height: 52px !important;
-  min-height: 52px !important;
-}
-
 a[href^="tel:"],
 a[href^="mailto:"] {
   transition: color 180ms ease;
@@ -304,7 +236,76 @@ p a:not([class]):hover {
   text-decoration: none;
 }
 
-/* 5. Шапка, меню и навигация */
+/* 5. Модальные окна и попапы */
+
+.modal-dialog a:not(.button):not(.modal-close):not([class^="q-social"]) {
+  color: var(--blue);
+}
+
+.modal-dialog a:hover {
+  text-decoration: none;
+}
+
+.modal-dialog .question-expert-phone a {
+  color: var(--blue);
+}
+
+.modal-dialog input:not([type="checkbox"]),
+.modal-dialog textarea {
+  padding: 15px 12px;
+}
+
+.modal-dialog :is(input, textarea, select, button) {
+  border-radius: 6px !important;
+}
+
+.modal-dialog .consent input[type="checkbox"] {
+  box-sizing: border-box;
+  width: 18px;
+  height: 18px;
+  border-radius: 3px !important;
+  padding: 0;
+}
+
+.modal-dialog .modal-close {
+  top: 20px;
+  right: 20px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50% !important;
+  background: #f2f6fb;
+  color: #5e7495;
+  font-size: 22px;
+  line-height: 1;
+}
+
+.mega-close,
+#mega-services .mega-close,
+#mega-industries .mega-close,
+.modal-dialog .modal-close {
+  background: #f0f4f9;
+}
+
+.mega-close:hover,
+#mega-services .mega-close:hover,
+#mega-industries .mega-close:hover,
+.modal-dialog .modal-close:hover {
+  background: #f6faff;
+}
+
+.mega-close:hover img,
+.modal-dialog .modal-close:hover img {
+  content: url("assets/icons/close-hover.svg");
+}
+
+.modal-dialog .button,
+.modal-dialog button:not(.modal-close) {
+  height: 52px !important;
+  min-height: 52px !important;
+}
+
+
+/* 6. Шапка, меню и навигация */
 
 .site-header {
   position: relative;
@@ -323,29 +324,32 @@ p a:not([class]):hover {
 
 .topbar .logo {
   display: flex;
-  width: 156px;
   min-width: 0;
   flex: 0 0 auto;
   flex-direction: column;
   align-items: flex-start;
-  gap: 4px;
   color: var(--muted);
-  font-size: 11.5px;
-  line-height: 1.2;
-  letter-spacing: 0.01em;
   white-space: nowrap;
+  width: 144px;
+  gap: 4px;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0;
 }
 
 .topbar .logo img {
-  width: 146px;
-  height: auto;
+  width: 141px;
   flex: 0 0 auto;
+  height: 32px;
 }
 
 .topbar .logo span {
   display: block;
   white-space: nowrap;
-  line-height: 1.15;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  letter-spacing: 0.24px;
 }
 
 .header-search-form {
@@ -374,9 +378,11 @@ p a:not([class]):hover {
   border: 0;
   padding: 0;
   background: transparent;
-  color: var(--text);
-  font-size: 15px;
   outline: none;
+  color: var(--muted-light);
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 19.2px;
 }
 
 .header-search-form input::placeholder {
@@ -385,14 +391,15 @@ p a:not([class]):hover {
 
 .header-search-form button {
   display: grid;
-  width: 28px;
-  height: 28px;
-  flex: 0 0 28px;
-  place-items: center;
+  flex: 0 0 24px;
+  FONT-VARIANT: JIS04;
   border: 0;
   padding: 0;
   background: transparent;
   cursor: pointer;
+  color: var(--text);
+  width: 24px;
+  height: 24px;
 }
 
 .search-button {
@@ -419,9 +426,9 @@ p a:not([class]):hover {
 }
 
 .search-icon {
-  width: 20px;
-  height: 20px;
-  flex: 0 0 20px;
+  width: 24px;
+  height: 24px;
+  flex: 0 0 24px;
   object-fit: contain;
 }
 
@@ -429,16 +436,18 @@ p a:not([class]):hover {
   display: flex;
   flex: 0 0 auto;
   align-items: center;
-  gap: 9px;
+  gap: 4px;
   color: var(--muted);
-  font-size: 13px;
-  line-height: 1.25;
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 17px;
+  margin-top: -3px;
 }
 
 .header-location img {
-  width: 34px;
-  height: auto;
-  flex: 0 0 auto;
+  width: 37px;
+  height: 23px;
+  flex: 0 0 37px;
 }
 
 .header-email {
@@ -804,26 +813,7 @@ p a:not([class]):hover {
   display: none;
 }
 
-/* 6. Первый экран и преимущества */
-
-.hero {
-  overflow: hidden;
-}
-
-.hero h1 span {
-  color: var(--blue);
-}
-
-.benefits {
-  display: grid;
-  grid-column: 1 / -1;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 28px;
-  margin-top: 24px;
-  padding-top: 8px;
-}
-
-/* 7. Общие элементы секций */
+/* 6. Общие элементы секций */
 
 .section {
   padding-block: 76px;
@@ -831,7 +821,6 @@ p a:not([class]):hover {
 
 .section-white {
   overflow: hidden;
-  border-radius: 80px;
   background: var(--white);
 }
 
@@ -881,6 +870,27 @@ p a:not([class]):hover {
 .eyebrow.light {
   color: #8ebcff;
 }
+
+/* 7. Первый экран и преимущества */
+
+.hero {
+  overflow: hidden;
+  padding-block: 0 !important;
+}
+
+.hero h1 span {
+  color: var(--blue);
+}
+
+.benefits {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+  margin-top: 24px;
+  padding-top: 8px;
+}
+
 
 /* 8. Услуги */
 
@@ -2731,26 +2741,6 @@ body.header-fixed {
   color: var(--muted);
 }
 
-.topbar .logo {
-    width: 144px;
-    gap: 4px;
-    font-size: 12px;
-    line-height: 16px;
-    letter-spacing: 0;
-  }
-
-.topbar .logo img {
-    width: 141px;
-    height: 32px;
-  }
-
-.topbar .logo span {
-    font-size: 12px;
-    font-weight: 400;
-    line-height: 16px;
-    letter-spacing: 0.24px;
-  }
-
 .header-desktop-tools {
     display: flex;
     height: 56px;
@@ -2760,26 +2750,6 @@ body.header-fixed {
     gap: 0 24px;
   }
 
-.header-search-form input {
-    color: var(--muted-light);
-    font-size: 16px;
-    font-weight: 300;
-    line-height: 19.2px;
-  }
-
-.header-search-form button {
-    width: 24px;
-    height: 24px;
-    flex-basis: 24px;
-    color: var(--text);
-  }
-
-.header-search-form .search-icon {
-  width: 24px;
-  height: 24px;
-  flex: 0 0 24px;
-}
-
 .header-contact-group {
     display: flex;
     width: 720px;
@@ -2788,21 +2758,6 @@ body.header-fixed {
     align-items: center;
     justify-content: space-between;
     gap: 24px;
-  }
-
-.header-location {
-    gap: 4px;
-    color: var(--muted);
-    font-size: 14px;
-    font-weight: 300;
-    line-height: 17px;
-    margin-top: -3px;
-  }
-
-.header-location img {
-    width: 37px;
-    height: 23px;
-    flex: 0 0 37px;
   }
 
 .header-location span {
@@ -4855,6 +4810,13 @@ body.drawer-open {
 
 /* 32. Страница «Эксперты» */
 .experts-page-section { padding-block: 54px 88px; background: var(--background); }
+.experts-breadcrumbs {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 4px;
+  min-height: 37px; margin-bottom: 60px; padding-top: 20px;
+  color: #3c4e67; font: 300 14px/1.2 "Onest", sans-serif;
+}
+.experts-breadcrumbs a { color: #1961cc; text-decoration: none; }
+.experts-breadcrumbs a:hover { text-decoration: underline; }
 .experts-page-section .section-heading { margin-bottom: 42px; }
 .experts-page-grid {
   display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px;
@@ -4878,42 +4840,51 @@ body.drawer-open {
 
 /* 33. Страница ошибки 404 */
 .error-main {
-  min-height: min(720px, calc(100vh - 180px)); display: grid; place-items: center;
-  overflow: hidden; padding: 72px 24px 88px; background: var(--background);
+  min-height: min(720px, calc(100vh - 180px));
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  padding: 80px 24px 88px;
+  background: var(--background);
 }
 .error-content { width: 100%; }
 .error-layout {
-  max-width: 1120px; margin-inline: auto; display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(320px, .95fr);
-  align-items: center; gap: clamp(32px, 6vw, 88px);
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 516fr) minmax(0, 734fr);
+  align-items: center;
+  gap: 40px;
 }
 .error-illustration {
-  min-width: 0; min-height: 420px; position: relative; display: grid;
+  min-width: 0; aspect-ratio: 516 / 480; position: relative; display: grid;
   place-items: center; isolation: isolate;
 }
 .error-illustration img {
-  position: absolute; z-index: -1; width: min(100%, 516px); height: auto; object-fit: contain;
+  position: absolute; z-index: -1; width: 100%; height: 100%; object-fit: contain;
 }
 .error-code {
-  color: var(--blue); font-size: clamp(150px, 22vw, 270px); font-weight: 700;
-  letter-spacing: -.09em; line-height: .8;
+  color: var(--blue);
+  font-size: 120px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1;
+  font-family: Onest, sans-serif;
+  margin: 6px 14px 0 0;
 }
-.error-copy { max-width: 480px; }
-.error-eyebrow {
-  margin: 0 0 14px; color: var(--blue); font-size: 14px; font-weight: 600;
-  letter-spacing: .08em; text-transform: uppercase;
-}
+.error-copy {max-width: 734px;margin-top: 8px;}
 .error-copy h1 {
-  margin: 0 0 18px; color: var(--navy); font-size: clamp(34px, 4vw, 52px);
-  font-weight: 500; line-height: 1.08;
+  margin: 0 0 14px;
+  color: #3c4e67;
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 1.2;
 }
-.error-copy > p:not(.error-eyebrow) {
-  margin: 0 0 30px; color: var(--muted); font-size: 17px; line-height: 1.55;
+.error-copy > p {
+  margin: 0 0 38px;
+  color: #3c4e67;
+  font-size: 20px;
+  line-height: 1.4;
+  max-width: 600px;
 }
-.error-copy .button { min-width: 180px; }
-.error-contact {
-  display: block; width: fit-content; margin-top: 20px; color: var(--blue);
-  font-size: 14px; text-decoration: underline; text-underline-offset: 3px;
-}
-.error-contact:hover { text-decoration: none; }
+.error-copy .button {width: 245px;min-width: 245px;min-height: 61px;font-size: 18px;}
 
